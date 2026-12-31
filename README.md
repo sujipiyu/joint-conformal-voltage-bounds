@@ -1,6 +1,6 @@
 # Joint conformal voltage bounds for distribution feeders with EV charging
 
-Code and results for the paper *Joint conformal voltage bounds for distribution feeders with electric vehicle charging: simultaneous coverage, charging-level calibration and a test on measured data* by [Sujit Kumar, Anubhav Kumar Pandey, G. Manikanta, Nandini K. K., Nikita Gupta, Priyanshu Kumar and Yanxia Sun].
+Code and results for the paper *Joint conformal voltage bounds for distribution feeders with electric vehicle charging: simultaneous coverage, charging-level calibration and a test on measured data* by Sujit Kumar, Anubhav Kumar Pandey, G. Manikanta, Nandini K. K., Nikita Gupta, Priyanshu Kumar and Yanxia Sun.
 
 The code calibrates one voltage band for all buses of a feeder, separately by EV charging level if wanted, and tests it on simulated feeders of 33, 69, 141 and 533 buses and on measured voltages.
 
