@@ -1,0 +1,1976 @@
+part,feeder,seed,analysis,setting,method,joint,width,share
+A,33,1,level,80,Joint,80.2125,4.56845,100
+A,33,1,level,80,Per bus,1.75,2.14886,100
+A,33,1,level,80,Bonferroni,92.425,6.96809,100
+A,33,1,level,90,Joint,89.675,5.16198,100
+A,33,1,level,90,Per bus,17.9,2.88272,100
+A,33,1,level,90,Bonferroni,95.9125,8.21583,100
+A,33,1,level,95,Joint,95.0375,5.80752,100
+A,33,1,level,95,Per bus,46.4,3.65349,100
+A,33,1,level,95,Bonferroni,97.8375,9.53328,100
+A,33,1,level,98,Joint,98.05,7.04782,100
+A,33,1,level,98,Per bus,76.75,4.89096,100
+A,33,1,level,98,Bonferroni,99.5,12.6619,100
+A,33,1,level,99,Joint,99.025,8.42118,100
+A,33,1,level,99,Per bus,88.225,5.9947,100
+A,33,1,level,99,Bonferroni,100,Inf,100
+A,33,1,penetration,0-0.2,Joint,98.7492,5.80752,19.9875
+A,33,1,penetration,0-0.2,CQR,97.3108,4.63821,19.9875
+A,33,1,penetration,0-0.2,Grouped,95.247,5.16846,19.9875
+A,33,1,penetration,0.2-0.4,Joint,98.5688,5.80752,20.0875
+A,33,1,penetration,0.2-0.4,CQR,96.3908,4.78232,20.0875
+A,33,1,penetration,0.2-0.4,Grouped,94.9596,5.36132,20.0875
+A,33,1,penetration,0.4-0.6,Joint,95.6231,5.80752,20.5625
+A,33,1,penetration,0.4-0.6,CQR,94.1033,5.08722,20.5625
+A,33,1,penetration,0.4-0.6,Grouped,94.7112,5.76778,20.5625
+A,33,1,penetration,0.6-0.8,Joint,93.7618,5.80752,19.8375
+A,33,1,penetration,0.6-0.8,CQR,93.9509,5.41445,19.8375
+A,33,1,penetration,0.6-0.8,Grouped,94.896,6.08068,19.8375
+A,33,1,penetration,0.8-1,Joint,88.2843,5.80752,19.525
+A,33,1,penetration,0.8-1,CQR,92.6376,5.86717,19.525
+A,33,1,penetration,0.8-1,Grouped,92.2535,6.53803,19.525
+A,33,1,base load,0.3-0.44,Joint,95.4261,5.80752,19.95
+A,33,1,base load,0.3-0.44,CQR,96.1153,5.09465,19.95
+A,33,1,base load,0.3-0.44,Grouped,95.2381,5.7804,19.95
+A,33,1,base load,0.44-0.58,Joint,95.8437,5.80752,20.15
+A,33,1,base load,0.44-0.58,CQR,95.9057,5.06913,20.15
+A,33,1,base load,0.44-0.58,Grouped,95.9057,5.79067,20.15
+A,33,1,base load,0.58-0.72,Joint,95.7565,5.80752,20.325
+A,33,1,base load,0.58-0.72,CQR,94.5879,5.05308,20.325
+A,33,1,base load,0.58-0.72,Grouped,94.8954,5.79182,20.325
+A,33,1,base load,0.72-0.86,Joint,94.8287,5.80752,20.0625
+A,33,1,base load,0.72-0.86,CQR,94.8287,5.18662,20.0625
+A,33,1,base load,0.72-0.86,Grouped,94.2056,5.73148,20.0625
+A,33,1,base load,0.86-1,Joint,93.2735,5.80752,19.5125
+A,33,1,base load,0.86-1,CQR,92.9532,5.37098,19.5125
+A,33,1,base load,0.86-1,Grouped,91.8001,5.80004,19.5125
+A,33,1,ev power,0-0.01,Joint,98.7104,5.80752,44.5875
+A,33,1,ev power,0-0.01,CQR,97.0844,4.62648,44.5875
+A,33,1,ev power,0-0.01,Grouped,94.9257,5.16028,44.5875
+A,33,1,ev power,0.01-0.03,Joint,98.4202,5.80752,23.7375
+A,33,1,ev power,0.01-0.03,CQR,96.3665,4.76509,23.7375
+A,33,1,ev power,0.01-0.03,Grouped,91.6272,4.97194,23.7375
+A,33,1,ev power,0.03-0.06,Joint,95.8298,5.80752,14.6875
+A,33,1,ev power,0.03-0.06,CQR,92,5.17813,14.6875
+A,33,1,ev power,0.03-0.06,Grouped,96.766,6.02208,14.6875
+A,33,1,ev power,0.06-0.12,Joint,88.5207,5.80752,10.5625
+A,33,1,ev power,0.06-0.12,CQR,89.3491,6.08755,10.5625
+A,33,1,ev power,0.06-0.12,Grouped,92.8994,6.30174,10.5625
+A,33,1,ev power,0.12-1,Joint,65.9533,5.80752,6.425
+A,33,1,ev power,0.12-1,CQR,89.8833,8.65288,6.425
+A,33,1,ev power,0.12-1,Grouped,98.4436,11.6364,6.425
+A,33,1,overall,all,Joint,95.0375,5.80752,100
+A,33,1,false alarm,all,Joint,7.8375,NaN,100
+A,33,1,missed,all,Joint,0.0125,NaN,100
+A,33,1,overall,all,CQR,94.8875,5.15343,100
+A,33,1,false alarm,all,CQR,7.05,NaN,100
+A,33,1,missed,all,CQR,0,NaN,100
+A,33,1,overall,all,Grouped,94.425,5.77881,100
+A,33,1,false alarm,all,Grouped,7.6875,NaN,100
+A,33,1,missed,all,Grouped,0.0125,NaN,100
+A,33,1,buses,1,Per bus,95.575,NaN,100
+A,33,1,buses,2,Per bus,89.45,NaN,100
+A,33,1,buses,5,Per bus,81.55,NaN,100
+A,33,1,buses,10,Per bus,73.45,NaN,100
+A,33,1,buses,20,Per bus,60.475,NaN,100
+A,33,1,buses,32,Per bus,46.4,NaN,100
+A,33,1,correlation,mean,errors,0.372332,4.35286,46.5986
+A,33,2,level,80,Joint,79.275,4.76868,100
+A,33,2,level,80,Per bus,1.9,2.09181,100
+A,33,2,level,80,Bonferroni,92.25,6.41332,100
+A,33,2,level,90,Joint,89.425,5.36084,100
+A,33,2,level,90,Per bus,18.6375,2.80341,100
+A,33,2,level,90,Bonferroni,95.6625,7.38963,100
+A,33,2,level,95,Joint,95.125,6.10899,100
+A,33,2,level,95,Per bus,46.6125,3.55703,100
+A,33,2,level,95,Bonferroni,98.225,8.39394,100
+A,33,2,level,98,Joint,97.925,7.04427,100
+A,33,2,level,98,Per bus,75.8375,4.70772,100
+A,33,2,level,98,Bonferroni,99.775,13.9253,100
+A,33,2,level,99,Joint,98.625,7.72166,100
+A,33,2,level,99,Per bus,87.95,5.63699,100
+A,33,2,level,99,Bonferroni,100,Inf,100
+A,33,2,penetration,0-0.2,Joint,98.2176,6.10899,20.3375
+A,33,2,penetration,0-0.2,CQR,96.3122,4.80077,20.3375
+A,33,2,penetration,0-0.2,Grouped,94.6527,5.4975,20.3375
+A,33,2,penetration,0.2-0.4,Joint,96.9298,6.10899,19.95
+A,33,2,penetration,0.2-0.4,CQR,95.2381,4.9769,19.95
+A,33,2,penetration,0.2-0.4,Grouped,94.1103,5.6951,19.95
+A,33,2,penetration,0.4-0.6,Joint,96.5605,6.10899,19.625
+A,33,2,penetration,0.4-0.6,CQR,95.2229,5.18017,19.625
+A,33,2,penetration,0.4-0.6,Grouped,95.5414,5.89929,19.625
+A,33,2,penetration,0.6-0.8,Joint,93.945,6.10899,20.4375
+A,33,2,penetration,0.6-0.8,CQR,93.7615,5.60221,20.4375
+A,33,2,penetration,0.6-0.8,Grouped,94.9235,6.23672,20.4375
+A,33,2,penetration,0.8-1,Joint,89.8855,6.10899,19.65
+A,33,2,penetration,0.8-1,CQR,92.43,6.00135,19.65
+A,33,2,penetration,0.8-1,Grouped,92.9389,6.44089,19.65
+A,33,2,base load,0.3-0.44,Joint,95.4601,6.10899,20.375
+A,33,2,base load,0.3-0.44,CQR,94.9693,5.16249,20.375
+A,33,2,base load,0.3-0.44,Grouped,94.6626,5.91321,20.375
+A,33,2,base load,0.44-0.58,Joint,96.3707,6.10899,19.2875
+A,33,2,base load,0.44-0.58,CQR,95.7874,5.1569,19.2875
+A,33,2,base load,0.44-0.58,Grouped,95.7874,5.94427,19.2875
+A,33,2,base load,0.58-0.72,Joint,95.116,6.10899,20.475
+A,33,2,base load,0.58-0.72,CQR,94.5055,5.24782,20.475
+A,33,2,base load,0.58-0.72,Grouped,95.3602,6.00772,20.475
+A,33,2,base load,0.72-0.86,Joint,95.3931,6.10899,20.35
+A,33,2,base load,0.72-0.86,CQR,94.8403,5.40026,20.35
+A,33,2,base load,0.72-0.86,Grouped,95.0246,5.95787,20.35
+A,33,2,base load,0.86-1,Joint,93.2735,6.10899,19.5125
+A,33,2,base load,0.86-1,CQR,92.8892,5.58686,19.5125
+A,33,2,base load,0.86-1,Grouped,91.2876,5.93672,19.5125
+A,33,2,ev power,0-0.01,Joint,97.9178,6.10899,44.425
+A,33,2,ev power,0-0.01,CQR,96.2015,4.74162,44.425
+A,33,2,ev power,0-0.01,Grouped,94.5132,5.48727,44.425
+A,33,2,ev power,0.01-0.03,Joint,97.428,6.10899,24.3
+A,33,2,ev power,0.01-0.03,CQR,94.9588,4.92202,24.3
+A,33,2,ev power,0.01-0.03,Grouped,93.107,5.42825,24.3
+A,33,2,ev power,0.03-0.06,Joint,97.5417,6.10899,14.2375
+A,33,2,ev power,0.03-0.06,CQR,93.9421,5.35647,14.2375
+A,33,2,ev power,0.03-0.06,Grouped,95.698,5.87412,14.2375
+A,33,2,ev power,0.06-0.12,Joint,91.7661,6.10899,10.475
+A,33,2,ev power,0.06-0.12,CQR,91.4081,6.32271,10.475
+A,33,2,ev power,0.06-0.12,Grouped,96.8974,7.01199,10.475
+A,33,2,ev power,0.12-1,Joint,67.8095,6.10899,6.5625
+A,33,2,ev power,0.12-1,CQR,88.9524,8.87814,6.5625
+A,33,2,ev power,0.12-1,Grouped,92.1905,9.51786,6.5625
+A,33,2,overall,all,Joint,95.125,6.10899,100
+A,33,2,false alarm,all,Joint,10.0375,NaN,100
+A,33,2,missed,all,Joint,0,NaN,100
+A,33,2,overall,all,CQR,94.6,5.31007,100
+A,33,2,false alarm,all,CQR,7.1,NaN,100
+A,33,2,missed,all,CQR,0.0125,NaN,100
+A,33,2,overall,all,Grouped,94.4375,5.95223,100
+A,33,2,false alarm,all,Grouped,9.5875,NaN,100
+A,33,2,missed,all,Grouped,0,NaN,100
+A,33,2,buses,1,Per bus,94.4625,NaN,100
+A,33,2,buses,2,Per bus,89.875,NaN,100
+A,33,2,buses,5,Per bus,81.0625,NaN,100
+A,33,2,buses,10,Per bus,70.6625,NaN,100
+A,33,2,buses,20,Per bus,57.7,NaN,100
+A,33,2,buses,32,Per bus,46.6125,NaN,100
+A,33,2,correlation,mean,errors,0.384491,4.13522,47.923
+A,33,3,level,80,Joint,79.825,4.73485,100
+A,33,3,level,80,Per bus,1.8,2.18583,100
+A,33,3,level,80,Bonferroni,93.35,7.10365,100
+A,33,3,level,90,Joint,90.525,5.45015,100
+A,33,3,level,90,Per bus,18.4125,2.94803,100
+A,33,3,level,90,Bonferroni,96.5,8.35404,100
+A,33,3,level,95,Joint,94.575,6.12876,100
+A,33,3,level,95,Per bus,46.9125,3.78294,100
+A,33,3,level,95,Bonferroni,98.675,11.9401,100
+A,33,3,level,98,Joint,98,7.62047,100
+A,33,3,level,98,Per bus,77.85,5.20568,100
+A,33,3,level,98,Bonferroni,99.575,15.1495,100
+A,33,3,level,99,Joint,98.6625,8.58817,100
+A,33,3,level,99,Per bus,88.9125,6.31796,100
+A,33,3,level,99,Bonferroni,100,Inf,100
+A,33,3,penetration,0-0.2,Joint,98.4252,6.12876,20.6375
+A,33,3,penetration,0-0.2,CQR,95.4573,4.61317,20.6375
+A,33,3,penetration,0-0.2,Grouped,94.1248,5.39205,20.6375
+A,33,3,penetration,0.2-0.4,Joint,98.0904,6.12876,19.6375
+A,33,3,penetration,0.2-0.4,CQR,95.6715,4.76139,19.6375
+A,33,3,penetration,0.2-0.4,Grouped,95.5442,5.67384,19.6375
+A,33,3,penetration,0.4-0.6,Joint,96.4946,6.12876,19.6125
+A,33,3,penetration,0.4-0.6,CQR,94.5825,4.98179,19.6125
+A,33,3,penetration,0.4-0.6,Grouped,96.4946,6.08648,19.6125
+A,33,3,penetration,0.6-0.8,Joint,91.8367,6.12876,20.2125
+A,33,3,penetration,0.6-0.8,CQR,93.8776,5.23793,20.2125
+A,33,3,penetration,0.6-0.8,Grouped,96.4131,6.50196,20.2125
+A,33,3,penetration,0.8-1,Joint,88.0025,6.12876,19.9
+A,33,3,penetration,0.8-1,CQR,90.3894,5.54543,19.9
+A,33,3,penetration,0.8-1,Grouped,94.0955,6.83828,19.9
+A,33,3,base load,0.3-0.44,Joint,96.402,6.12876,20.15
+A,33,3,base load,0.3-0.44,CQR,94.9752,4.88522,20.15
+A,33,3,base load,0.3-0.44,Grouped,95.8437,6.03164,20.15
+A,33,3,base load,0.44-0.58,Joint,95.226,6.12876,19.6375
+A,33,3,base load,0.44-0.58,CQR,94.5894,4.93307,19.6375
+A,33,3,base load,0.44-0.58,Grouped,96.1171,6.16312,19.6375
+A,33,3,base load,0.58-0.72,Joint,94.5846,6.12876,20.3125
+A,33,3,base load,0.58-0.72,CQR,93.7846,4.98008,20.3125
+A,33,3,base load,0.58-0.72,Grouped,96.1231,6.07515,20.3125
+A,33,3,base load,0.72-0.86,Joint,94.1176,6.12876,19.7625
+A,33,3,base load,0.72-0.86,CQR,94.3707,5.07318,19.7625
+A,33,3,base load,0.72-0.86,Grouped,95.3194,6.12354,19.7625
+A,33,3,base load,0.86-1,Joint,92.5512,6.12876,20.1375
+A,33,3,base load,0.86-1,CQR,92.3029,5.25935,20.1375
+A,33,3,base load,0.86-1,Grouped,93.234,6.08757,20.1375
+A,33,3,ev power,0-0.01,Joint,98.5806,6.12876,44.9125
+A,33,3,ev power,0-0.01,CQR,96.1035,4.60971,44.9125
+A,33,3,ev power,0-0.01,Grouped,95.2407,5.37485,44.9125
+A,33,3,ev power,0.01-0.03,Joint,98.6535,6.12876,24.1375
+A,33,3,ev power,0.01-0.03,CQR,95.1321,4.7528,24.1375
+A,33,3,ev power,0.01-0.03,Grouped,94.1481,5.25522,24.1375
+A,33,3,ev power,0.03-0.06,Joint,97.1103,6.12876,14.275
+A,33,3,ev power,0.03-0.06,CQR,93.958,5.09719,14.275
+A,33,3,ev power,0.03-0.06,Grouped,95.972,5.8958,14.275
+A,33,3,ev power,0.06-0.12,Joint,87.7404,6.12876,10.4
+A,33,3,ev power,0.06-0.12,CQR,89.5433,5.73714,10.4
+A,33,3,ev power,0.06-0.12,Grouped,97.9567,8.16725,10.4
+A,33,3,ev power,0.12-1,Joint,55.7769,6.12876,6.275
+A,33,3,ev power,0.12-1,CQR,82.0717,7.72176,6.275
+A,33,3,ev power,0.12-1,Grouped,94.6215,11.5098,6.275
+A,33,3,overall,all,Joint,94.575,6.12876,100
+A,33,3,false alarm,all,Joint,9.125,NaN,100
+A,33,3,missed,all,Joint,0.0625,NaN,100
+A,33,3,overall,all,CQR,94,5.02637,100
+A,33,3,false alarm,all,CQR,6.6875,NaN,100
+A,33,3,missed,all,CQR,0.0375,NaN,100
+A,33,3,overall,all,Grouped,95.325,6.09572,100
+A,33,3,false alarm,all,Grouped,8.975,NaN,100
+A,33,3,missed,all,Grouped,0.0125,NaN,100
+A,33,3,buses,1,Per bus,94.475,NaN,100
+A,33,3,buses,2,Per bus,92.475,NaN,100
+A,33,3,buses,5,Per bus,87.2375,NaN,100
+A,33,3,buses,10,Per bus,79.3125,NaN,100
+A,33,3,buses,20,Per bus,64.8125,NaN,100
+A,33,3,buses,32,Per bus,46.9125,NaN,100
+A,33,3,correlation,mean,errors,0.382038,4.17445,47.6502
+A,33,4,level,80,Joint,80.1375,4.59392,100
+A,33,4,level,80,Per bus,2,2.13505,100
+A,33,4,level,80,Bonferroni,94.975,7.88232,100
+A,33,4,level,90,Joint,91.0125,5.33785,100
+A,33,4,level,90,Per bus,20.6875,2.91931,100
+A,33,4,level,90,Bonferroni,97.875,10.1417,100
+A,33,4,level,95,Joint,96.025,6.23959,100
+A,33,4,level,95,Per bus,50.0375,3.87312,100
+A,33,4,level,95,Bonferroni,98.975,12.5869,100
+A,33,4,level,98,Joint,98.525,8.11669,100
+A,33,4,level,98,Per bus,79.2125,5.50648,100
+A,33,4,level,98,Bonferroni,99.65,15.7432,100
+A,33,4,level,99,Joint,99.2875,9.49027,100
+A,33,4,level,99,Per bus,90.075,6.88943,100
+A,33,4,level,99,Bonferroni,100,Inf,100
+A,33,4,penetration,0-0.2,Joint,99.3163,6.23959,20.1125
+A,33,4,penetration,0-0.2,CQR,96.4574,4.66819,20.1125
+A,33,4,penetration,0-0.2,Grouped,93.7228,5.13446,20.1125
+A,33,4,penetration,0.2-0.4,Joint,97.6861,6.23959,19.9875
+A,33,4,penetration,0.2-0.4,CQR,95.8724,4.81055,19.9875
+A,33,4,penetration,0.2-0.4,Grouped,94.3715,5.46041,19.9875
+A,33,4,penetration,0.4-0.6,Joint,97.4668,6.23959,19.7375
+A,33,4,penetration,0.4-0.6,CQR,95.2502,5.02423,19.7375
+A,33,4,penetration,0.4-0.6,Grouped,95.2502,5.90846,19.7375
+A,33,4,penetration,0.6-0.8,Joint,94.8941,6.23959,20.075
+A,33,4,penetration,0.6-0.8,CQR,93.6488,5.28316,20.075
+A,33,4,penetration,0.6-0.8,Grouped,95.8281,6.39064,20.075
+A,33,4,penetration,0.8-1,Joint,90.7903,6.23959,20.0875
+A,33,4,penetration,0.8-1,CQR,92.2838,5.60659,20.0875
+A,33,4,penetration,0.8-1,Grouped,93.5283,6.89974,20.0875
+A,33,4,base load,0.3-0.44,Joint,96.4264,6.23959,20.2875
+A,33,4,base load,0.3-0.44,CQR,95.3173,4.87354,20.2875
+A,33,4,base load,0.3-0.44,Grouped,96.1799,5.97184,20.2875
+A,33,4,base load,0.44-0.58,Joint,96.7275,6.23959,19.8625
+A,33,4,base load,0.44-0.58,CQR,95.0283,4.92003,19.8625
+A,33,4,base load,0.44-0.58,Grouped,96.224,6.01312,19.8625
+A,33,4,base load,0.58-0.72,Joint,96.3648,6.23959,19.6
+A,33,4,base load,0.58-0.72,CQR,94.7066,4.94375,19.6
+A,33,4,base load,0.58-0.72,Grouped,95.3444,5.86194,19.6
+A,33,4,base load,0.72-0.86,Joint,95.7941,6.23959,19.9125
+A,33,4,base load,0.72-0.86,CQR,94.162,5.19294,19.9125
+A,33,4,base load,0.72-0.86,Grouped,93.5342,5.93253,19.9125
+A,33,4,base load,0.86-1,Joint,94.8371,6.23959,20.3375
+A,33,4,base load,0.86-1,CQR,94.284,5.4574,20.3375
+A,33,4,base load,0.86-1,Grouped,91.4567,6.01357,20.3375
+A,33,4,ev power,0-0.01,Joint,99.2711,6.23959,44.5875
+A,33,4,ev power,0-0.01,CQR,96.6078,4.61393,44.5875
+A,33,4,ev power,0-0.01,Grouped,93.3277,5.04398,44.5875
+A,33,4,ev power,0.01-0.03,Joint,98.7714,6.23959,23.4
+A,33,4,ev power,0.01-0.03,CQR,96.5812,4.79274,23.4
+A,33,4,ev power,0.01-0.03,Grouped,95.5128,5.4158,23.4
+A,33,4,ev power,0.03-0.06,Joint,98.2157,6.23959,15.4125
+A,33,4,ev power,0.03-0.06,CQR,94.2417,5.18521,15.4125
+A,33,4,ev power,0.03-0.06,Grouped,95.3771,5.71423,15.4125
+A,33,4,ev power,0.06-0.12,Joint,90.38,6.23959,10.525
+A,33,4,ev power,0.06-0.12,CQR,90.2613,5.94034,10.525
+A,33,4,ev power,0.06-0.12,Grouped,94.5368,7.05304,10.525
+A,33,4,ev power,0.12-1,Joint,65.8436,6.23959,6.075
+A,33,4,ev power,0.12-1,CQR,82.3045,7.83123,6.075
+A,33,4,ev power,0.12-1,Grouped,97.5309,13.4953,6.075
+A,33,4,overall,all,Joint,96.025,6.23959,100
+A,33,4,false alarm,all,Joint,8.3875,NaN,100
+A,33,4,missed,all,Joint,0.025,NaN,100
+A,33,4,overall,all,CQR,94.7,5.07888,100
+A,33,4,false alarm,all,CQR,6.6625,NaN,100
+A,33,4,missed,all,CQR,0.0125,NaN,100
+A,33,4,overall,all,Grouped,94.5375,5.95916,100
+A,33,4,false alarm,all,Grouped,7.95,NaN,100
+A,33,4,missed,all,Grouped,0.025,NaN,100
+A,33,4,buses,1,Per bus,95.0625,NaN,100
+A,33,4,buses,2,Per bus,89.975,NaN,100
+A,33,4,buses,5,Per bus,78.8125,NaN,100
+A,33,4,buses,10,Per bus,69.5,NaN,100
+A,33,4,buses,20,Per bus,60.4125,NaN,100
+A,33,4,buses,32,Per bus,50.0375,NaN,100
+A,33,4,correlation,mean,errors,0.385319,4.14366,47.8572
+A,33,5,level,80,Joint,79.8375,4.61847,100
+A,33,5,level,80,Per bus,1.35,2.07607,100
+A,33,5,level,80,Bonferroni,93.225,7.07489,100
+A,33,5,level,90,Joint,89.9375,5.25415,100
+A,33,5,level,90,Per bus,18.35,2.83102,100
+A,33,5,level,90,Bonferroni,96.5375,8.3939,100
+A,33,5,level,95,Joint,94.725,5.84791,100
+A,33,5,level,95,Per bus,47.8875,3.62876,100
+A,33,5,level,95,Bonferroni,98.4,9.97875,100
+A,33,5,level,98,Joint,98.25,7.13396,100
+A,33,5,level,98,Per bus,77.625,4.98604,100
+A,33,5,level,98,Bonferroni,99.55,12.1488,100
+A,33,5,level,99,Joint,99.125,8.25137,100
+A,33,5,level,99,Per bus,89.025,6.0722,100
+A,33,5,level,99,Bonferroni,100,Inf,100
+A,33,5,penetration,0-0.2,Joint,97.0037,5.84791,20.025
+A,33,5,penetration,0-0.2,CQR,95.9426,4.81947,20.025
+A,33,5,penetration,0-0.2,Grouped,92.6966,5.27403,20.025
+A,33,5,penetration,0.2-0.4,Joint,98.0308,5.84791,20.3125
+A,33,5,penetration,0.2-0.4,CQR,96.6154,5.00748,20.3125
+A,33,5,penetration,0.2-0.4,Grouped,96.4308,5.46342,20.3125
+A,33,5,penetration,0.4-0.6,Joint,95.4859,5.84791,19.9375
+A,33,5,penetration,0.4-0.6,CQR,94.6082,5.28863,19.9375
+A,33,5,penetration,0.4-0.6,Grouped,94.9843,5.81535,19.9375
+A,33,5,penetration,0.6-0.8,Joint,93.7618,5.84791,19.8375
+A,33,5,penetration,0.6-0.8,CQR,94.959,5.59333,19.8375
+A,33,5,penetration,0.6-0.8,Grouped,95.0851,6.08626,19.8375
+A,33,5,penetration,0.8-1,Joint,89.252,5.84791,19.8875
+A,33,5,penetration,0.8-1,CQR,94.0918,5.95764,19.8875
+A,33,5,penetration,0.8-1,Grouped,92.709,6.34181,19.8875
+A,33,5,base load,0.3-0.44,Joint,94.6407,5.84791,20.525
+A,33,5,base load,0.3-0.44,CQR,95.3715,5.15732,20.525
+A,33,5,base load,0.3-0.44,Grouped,94.9452,5.81159,20.525
+A,33,5,base load,0.44-0.58,Joint,95.3746,5.84791,19.1875
+A,33,5,base load,0.44-0.58,CQR,95.2443,5.1521,19.1875
+A,33,5,base load,0.44-0.58,Grouped,95.5049,5.80452,19.1875
+A,33,5,base load,0.58-0.72,Joint,95.5542,5.84791,19.9625
+A,33,5,base load,0.58-0.72,CQR,95.2411,5.27677,19.9625
+A,33,5,base load,0.58-0.72,Grouped,94.6775,5.80051,19.9625
+A,33,5,base load,0.72-0.86,Joint,94.9235,5.84791,20.4375
+A,33,5,base load,0.72-0.86,CQR,95.4128,5.38729,20.4375
+A,33,5,base load,0.72-0.86,Grouped,92.9052,5.75548,20.4375
+A,33,5,base load,0.86-1,Joint,93.149,5.84791,19.8875
+A,33,5,base load,0.86-1,CQR,94.9717,5.67979,19.8875
+A,33,5,base load,0.86-1,Grouped,93.9661,5.79828,19.8875
+A,33,5,ev power,0-0.01,Joint,97.984,5.84791,45.2625
+A,33,5,ev power,0-0.01,CQR,96.9622,4.7583,45.2625
+A,33,5,ev power,0-0.01,Grouped,94.0072,5.25317,45.2625
+A,33,5,ev power,0.01-0.03,Joint,97.9069,5.84791,23.8875
+A,33,5,ev power,0.01-0.03,CQR,96.1277,4.97274,23.8875
+A,33,5,ev power,0.01-0.03,Grouped,94.0345,5.19968,23.8875
+A,33,5,ev power,0.03-0.06,Joint,95.972,5.84791,14.275
+A,33,5,ev power,0.03-0.06,CQR,94.5709,5.54597,14.275
+A,33,5,ev power,0.03-0.06,Grouped,95.1839,5.7532,14.275
+A,33,5,ev power,0.06-0.12,Joint,89.1509,5.84791,10.6
+A,33,5,ev power,0.06-0.12,CQR,91.6274,6.44871,10.6
+A,33,5,ev power,0.06-0.12,Grouped,94.4575,6.52486,10.6
+A,33,5,ev power,0.12-1,Joint,64.2259,5.84791,5.975
+A,33,5,ev power,0.12-1,CQR,86.8201,8.60634,5.975
+A,33,5,ev power,0.12-1,Grouped,96.6527,11.0663,5.975
+A,33,5,overall,all,Joint,94.725,5.84791,100
+A,33,5,false alarm,all,Joint,8.75,NaN,100
+A,33,5,missed,all,Joint,0.0125,NaN,100
+A,33,5,overall,all,CQR,95.25,5.33107,100
+A,33,5,false alarm,all,CQR,6.775,NaN,100
+A,33,5,missed,all,CQR,0,NaN,100
+A,33,5,overall,all,Grouped,94.3875,5.79391,100
+A,33,5,false alarm,all,Grouped,8.6,NaN,100
+A,33,5,missed,all,Grouped,0,NaN,100
+A,33,5,buses,1,Per bus,95.325,NaN,100
+A,33,5,buses,2,Per bus,93.175,NaN,100
+A,33,5,buses,5,Per bus,90.1875,NaN,100
+A,33,5,buses,10,Per bus,81.7,NaN,100
+A,33,5,buses,20,Per bus,67.9375,NaN,100
+A,33,5,buses,32,Per bus,47.8875,NaN,100
+A,33,5,correlation,mean,errors,0.365906,4.48389,45.8468
+A,69,1,level,80,Joint,79.9125,4.1455,100
+A,69,1,level,80,Per bus,0,1.77666,100
+A,69,1,level,80,Bonferroni,89.9125,5.14016,100
+A,69,1,level,90,Joint,89.875,4.56922,100
+A,69,1,level,90,Per bus,0.925,2.31978,100
+A,69,1,level,90,Bonferroni,96.2625,6.21118,100
+A,69,1,level,95,Joint,95.1125,5.01378,100
+A,69,1,level,95,Per bus,10.25,2.81702,100
+A,69,1,level,95,Bonferroni,97.875,6.78282,100
+A,69,1,level,98,Joint,97.9375,5.55632,100
+A,69,1,level,98,Per bus,42.4125,3.49913,100
+A,69,1,level,98,Bonferroni,100,Inf,100
+A,69,1,level,99,Joint,99.3,6.52371,100
+A,69,1,level,99,Per bus,65.8875,4.00115,100
+A,69,1,level,99,Bonferroni,100,Inf,100
+A,69,1,penetration,0-0.2,Joint,97.2152,5.01378,19.75
+A,69,1,penetration,0-0.2,CQR,96.1392,4.51813,19.75
+A,69,1,penetration,0-0.2,Grouped,95,4.70102,19.75
+A,69,1,penetration,0.2-0.4,Joint,97.4327,5.01378,19.9625
+A,69,1,penetration,0.2-0.4,CQR,95.8673,4.54985,19.9625
+A,69,1,penetration,0.2-0.4,Grouped,95.2411,4.79558,19.9625
+A,69,1,penetration,0.4-0.6,Joint,96.0551,5.01378,19.9625
+A,69,1,penetration,0.4-0.6,CQR,95.1158,4.62256,19.9625
+A,69,1,penetration,0.4-0.6,Grouped,93.4878,4.97191,19.9625
+A,69,1,penetration,0.6-0.8,Joint,94.4853,5.01378,20.4
+A,69,1,penetration,0.6-0.8,CQR,94.7917,4.69945,20.4
+A,69,1,penetration,0.6-0.8,Grouped,95.2206,5.10058,20.4
+A,69,1,penetration,0.8-1,Joint,90.4015,5.01378,19.925
+A,69,1,penetration,0.8-1,CQR,94.4166,4.80886,19.925
+A,69,1,penetration,0.8-1,Grouped,93.0991,5.25586,19.925
+A,69,1,base load,0.3-0.44,Joint,96.1963,5.01378,20.375
+A,69,1,base load,0.3-0.44,CQR,96.5031,4.44215,20.375
+A,69,1,base load,0.3-0.44,Grouped,96.3804,4.96703,20.375
+A,69,1,base load,0.44-0.58,Joint,96.3614,5.01378,19.925
+A,69,1,base load,0.44-0.58,CQR,95.9222,4.50474,19.925
+A,69,1,base load,0.44-0.58,Grouped,95.9222,4.98805,19.925
+A,69,1,base load,0.58-0.72,Joint,95.6843,5.01378,20.275
+A,69,1,base load,0.58-0.72,CQR,95.0678,4.60134,20.275
+A,69,1,base load,0.58-0.72,Grouped,95.3761,4.97048,20.275
+A,69,1,base load,0.72-0.86,Joint,94.4304,5.01378,19.75
+A,69,1,base load,0.72-0.86,CQR,94.6203,4.74386,19.75
+A,69,1,base load,0.72-0.86,Grouped,93.038,4.9586,19.75
+A,69,1,base load,0.86-1,Joint,92.8208,5.01378,19.675
+A,69,1,base load,0.86-1,CQR,94.155,4.91861,19.675
+A,69,1,base load,0.86-1,Grouped,91.2325,4.94559,19.675
+A,69,1,ev power,0-0.01,Joint,97.6646,5.01378,44.425
+A,69,1,ev power,0-0.01,CQR,95.8357,4.51004,44.425
+A,69,1,ev power,0-0.01,Grouped,94.6258,4.70448,44.425
+A,69,1,ev power,0.01-0.03,Joint,96.8351,5.01378,24.4875
+A,69,1,ev power,0.01-0.03,CQR,95.9673,4.56486,24.4875
+A,69,1,ev power,0.01-0.03,Grouped,93.2619,4.58682,24.4875
+A,69,1,ev power,0.03-0.06,Joint,95.3743,5.01378,14.8625
+A,69,1,ev power,0.03-0.06,CQR,95.122,4.67926,14.8625
+A,69,1,ev power,0.03-0.06,Grouped,93.1034,4.79841,14.8625
+A,69,1,ev power,0.06-0.12,Joint,91.128,5.01378,9.8625
+A,69,1,ev power,0.06-0.12,CQR,94.4233,4.87424,9.8625
+A,69,1,ev power,0.06-0.12,Grouped,97.4651,5.9601,9.8625
+A,69,1,ev power,0.12-1,Joint,76.2279,5.01378,6.3625
+A,69,1,ev power,0.12-1,CQR,90.1768,5.38537,6.3625
+A,69,1,ev power,0.12-1,Grouped,95.6778,7.10242,6.3625
+A,69,1,overall,all,Joint,95.1125,5.01378,100
+A,69,1,false alarm,all,Joint,7.6875,NaN,100
+A,69,1,missed,all,Joint,0,NaN,100
+A,69,1,overall,all,CQR,95.2625,4.64023,100
+A,69,1,false alarm,all,CQR,6.8125,NaN,100
+A,69,1,missed,all,CQR,0,NaN,100
+A,69,1,overall,all,Grouped,94.4125,4.96603,100
+A,69,1,false alarm,all,Grouped,7.625,NaN,100
+A,69,1,missed,all,Grouped,0,NaN,100
+A,69,1,buses,1,Per bus,94.5625,NaN,100
+A,69,1,buses,2,Per bus,91.275,NaN,100
+A,69,1,buses,5,Per bus,79.7625,NaN,100
+A,69,1,buses,10,Per bus,66.7,NaN,100
+A,69,1,buses,20,Per bus,46.675,NaN,100
+A,69,1,buses,32,Per bus,31.575,NaN,100
+A,69,1,buses,50,Per bus,16.2,NaN,100
+A,69,1,buses,68,Per bus,10.25,NaN,100
+A,69,1,correlation,mean,errors,0.147255,13.5645,24.8308
+A,69,2,level,80,Joint,79.5,4.09887,100
+A,69,2,level,80,Per bus,0,1.77636,100
+A,69,2,level,80,Bonferroni,90.2625,5.10896,100
+A,69,2,level,90,Joint,90.7125,4.55184,100
+A,69,2,level,90,Per bus,0.9,2.31902,100
+A,69,2,level,90,Bonferroni,95.9875,5.86657,100
+A,69,2,level,95,Joint,95.375,4.98397,100
+A,69,2,level,95,Per bus,11.3375,2.83385,100
+A,69,2,level,95,Bonferroni,98.15,6.5348,100
+A,69,2,level,98,Joint,98.45,5.81485,100
+A,69,2,level,98,Per bus,43.125,3.50395,100
+A,69,2,level,98,Bonferroni,100,Inf,100
+A,69,2,level,99,Joint,99.275,6.62734,100
+A,69,2,level,99,Per bus,66.4875,4.01859,100
+A,69,2,level,99,Bonferroni,100,Inf,100
+A,69,2,penetration,0-0.2,Joint,97.4571,4.98397,19.6625
+A,69,2,penetration,0-0.2,CQR,97.1392,4.58404,19.6625
+A,69,2,penetration,0-0.2,Grouped,94.4692,4.6334,19.6625
+A,69,2,penetration,0.2-0.4,Joint,97.0477,4.98397,19.9
+A,69,2,penetration,0.2-0.4,CQR,97.1106,4.62079,19.9
+A,69,2,penetration,0.2-0.4,Grouped,96.0427,4.81831,19.9
+A,69,2,penetration,0.4-0.6,Joint,96.7445,4.98397,20.35
+A,69,2,penetration,0.4-0.6,CQR,97.113,4.67555,20.35
+A,69,2,penetration,0.4-0.6,Grouped,96.0688,5.00183,20.35
+A,69,2,penetration,0.6-0.8,Joint,95.1493,4.98397,20.1
+A,69,2,penetration,0.6-0.8,CQR,95.8955,4.73024,20.1
+A,69,2,penetration,0.6-0.8,Grouped,96.2687,5.20448,20.1
+A,69,2,penetration,0.8-1,Joint,90.4941,4.98397,19.9875
+A,69,2,penetration,0.8-1,CQR,95.0594,4.78637,19.9875
+A,69,2,penetration,0.8-1,Grouped,94.9343,5.35531,19.9875
+A,69,2,base load,0.3-0.44,Joint,95.9011,4.98397,20.7375
+A,69,2,base load,0.3-0.44,CQR,96.5642,4.45169,20.7375
+A,69,2,base load,0.3-0.44,Grouped,96.9259,4.9915,20.7375
+A,69,2,base load,0.44-0.58,Joint,96.8214,4.98397,19.6625
+A,69,2,base load,0.44-0.58,CQR,97.1392,4.53577,19.6625
+A,69,2,base load,0.44-0.58,Grouped,96.8214,5.00778,19.6625
+A,69,2,base load,0.58-0.72,Joint,96.1039,4.98397,20.2125
+A,69,2,base load,0.58-0.72,CQR,97.0315,4.6489,20.2125
+A,69,2,base load,0.58-0.72,Grouped,96.2276,5.01381,20.2125
+A,69,2,base load,0.72-0.86,Joint,95.0777,4.98397,19.3
+A,69,2,base load,0.72-0.86,CQR,96.6969,4.79559,19.3
+A,69,2,base load,0.72-0.86,Grouped,94.9482,5.0111,19.3
+A,69,2,base load,0.86-1,Joint,92.9683,4.98397,20.0875
+A,69,2,base load,0.86-1,CQR,94.8973,4.97614,20.0875
+A,69,2,base load,0.86-1,Grouped,92.8438,4.99777,20.0875
+A,69,2,ev power,0-0.01,Joint,97.7685,4.98397,44.8125
+A,69,2,ev power,0-0.01,CQR,97.4616,4.56893,44.8125
+A,69,2,ev power,0-0.01,Grouped,94.7559,4.59444,44.8125
+A,69,2,ev power,0.01-0.03,Joint,97.1853,4.98397,23.5375
+A,69,2,ev power,0.01-0.03,CQR,97.1322,4.62952,23.5375
+A,69,2,ev power,0.01-0.03,Grouped,95.2735,4.71939,23.5375
+A,69,2,ev power,0.03-0.06,Joint,96.8644,4.98397,14.75
+A,69,2,ev power,0.03-0.06,CQR,96.9492,4.71907,14.75
+A,69,2,ev power,0.03-0.06,Grouped,97.2881,5.08302,14.75
+A,69,2,ev power,0.06-0.12,Joint,91.2736,4.98397,10.6
+A,69,2,ev power,0.06-0.12,CQR,94.8113,4.86976,10.6
+A,69,2,ev power,0.06-0.12,Grouped,97.0519,5.64091,10.6
+A,69,2,ev power,0.12-1,Joint,75,4.98397,6.3
+A,69,2,ev power,0.12-1,CQR,88.4921,5.24479,6.3
+A,69,2,ev power,0.12-1,Grouped,95.8333,7.72793,6.3
+A,69,2,overall,all,Joint,95.375,4.98397,100
+A,69,2,false alarm,all,Joint,6.975,NaN,100
+A,69,2,missed,all,Joint,0,NaN,100
+A,69,2,overall,all,CQR,96.4625,4.6798,100
+A,69,2,false alarm,all,CQR,6.15,NaN,100
+A,69,2,missed,all,CQR,0.0125,NaN,100
+A,69,2,overall,all,Grouped,95.5625,5.00425,100
+A,69,2,false alarm,all,Grouped,7,NaN,100
+A,69,2,missed,all,Grouped,0,NaN,100
+A,69,2,buses,1,Per bus,95.525,NaN,100
+A,69,2,buses,2,Per bus,91.725,NaN,100
+A,69,2,buses,5,Per bus,81.55,NaN,100
+A,69,2,buses,10,Per bus,69,NaN,100
+A,69,2,buses,20,Per bus,49.2625,NaN,100
+A,69,2,buses,32,Per bus,33.2,NaN,100
+A,69,2,buses,50,Per bus,19.7625,NaN,100
+A,69,2,buses,68,Per bus,11.3375,NaN,100
+A,69,2,correlation,mean,errors,0.146895,13.4723,24.9512
+A,69,3,level,80,Joint,79.45,4.14261,100
+A,69,3,level,80,Per bus,0,1.781,100
+A,69,3,level,80,Bonferroni,90.5875,5.20263,100
+A,69,3,level,90,Joint,90.2375,4.58852,100
+A,69,3,level,90,Per bus,0.725,2.33408,100
+A,69,3,level,90,Bonferroni,96.0375,6.25897,100
+A,69,3,level,95,Joint,94.5875,4.96823,100
+A,69,3,level,95,Per bus,11.0375,2.8423,100
+A,69,3,level,95,Bonferroni,97.8625,7.1946,100
+A,69,3,level,98,Joint,98.075,5.6337,100
+A,69,3,level,98,Per bus,43.9,3.5082,100
+A,69,3,level,98,Bonferroni,100,Inf,100
+A,69,3,level,99,Joint,98.825,6.01554,100
+A,69,3,level,99,Per bus,67.7375,4.02918,100
+A,69,3,level,99,Bonferroni,100,Inf,100
+A,69,3,penetration,0-0.2,Joint,97.3635,4.96823,19.9125
+A,69,3,penetration,0-0.2,CQR,95.2919,4.45233,19.9125
+A,69,3,penetration,0-0.2,Grouped,96.3591,4.81465,19.9125
+A,69,3,penetration,0.2-0.4,Joint,96.6456,4.96823,19.75
+A,69,3,penetration,0.2-0.4,CQR,95.3797,4.51385,19.75
+A,69,3,penetration,0.2-0.4,Grouped,95.8861,4.91741,19.75
+A,69,3,penetration,0.4-0.6,Joint,95.1523,4.96823,20.1125
+A,69,3,penetration,0.4-0.6,CQR,95.5252,4.58841,20.1125
+A,69,3,penetration,0.4-0.6,Grouped,95.7738,5.14528,20.1125
+A,69,3,penetration,0.6-0.8,Joint,93.731,4.96823,20.5375
+A,69,3,penetration,0.6-0.8,CQR,94.157,4.6731,20.5375
+A,69,3,penetration,0.6-0.8,Grouped,95.4352,5.34057,20.5375
+A,69,3,penetration,0.8-1,Joint,90.0317,4.96823,19.6875
+A,69,3,penetration,0.8-1,CQR,92.127,4.81283,19.6875
+A,69,3,penetration,0.8-1,Grouped,93.9683,5.59136,19.6875
+A,69,3,base load,0.3-0.44,Joint,95.5808,4.96823,19.8
+A,69,3,base load,0.3-0.44,CQR,95.3914,4.42246,19.8
+A,69,3,base load,0.3-0.44,Grouped,96.4015,5.1428,19.8
+A,69,3,base load,0.44-0.58,Joint,96.1226,4.96823,19.9875
+A,69,3,base load,0.44-0.58,CQR,95.5597,4.45249,19.9875
+A,69,3,base load,0.44-0.58,Grouped,96.9981,5.17328,19.9875
+A,69,3,base load,0.58-0.72,Joint,95.5168,4.96823,20.075
+A,69,3,base load,0.58-0.72,CQR,94.3337,4.57558,20.075
+A,69,3,base load,0.58-0.72,Grouped,96.5753,5.18278,20.075
+A,69,3,base load,0.72-0.86,Joint,94.6197,4.96823,20.2125
+A,69,3,base load,0.72-0.86,CQR,93.6302,4.70392,20.2125
+A,69,3,base load,0.72-0.86,Grouped,95.671,5.17647,20.2125
+A,69,3,base load,0.86-1,Joint,91.0916,4.96823,19.925
+A,69,3,base load,0.86-1,CQR,93.601,4.88455,19.925
+A,69,3,base load,0.86-1,Grouped,91.7817,5.136,19.925
+A,69,3,ev power,0-0.01,Joint,97.2774,4.96823,44.075
+A,69,3,ev power,0-0.01,CQR,95.7175,4.43772,44.075
+A,69,3,ev power,0-0.01,Grouped,96.1997,4.81025,44.075
+A,69,3,ev power,0.01-0.03,Joint,96.6049,4.96823,24.3
+A,69,3,ev power,0.01-0.03,CQR,94.9074,4.50858,24.3
+A,69,3,ev power,0.01-0.03,Grouped,93.9815,4.77114,24.3
+A,69,3,ev power,0.03-0.06,Joint,95.3084,4.96823,14.3875
+A,69,3,ev power,0.03-0.06,CQR,95.2215,4.64687,14.3875
+A,69,3,ev power,0.03-0.06,Grouped,95.8297,5.04712,14.3875
+A,69,3,ev power,0.06-0.12,Joint,90.9942,4.96823,10.6875
+A,69,3,ev power,0.06-0.12,CQR,92.2807,4.91531,10.6875
+A,69,3,ev power,0.06-0.12,Grouped,93.6842,5.25621,10.6875
+A,69,3,ev power,0.12-1,Joint,73.2824,4.96823,6.55
+A,69,3,ev power,0.12-1,CQR,86.8321,5.53836,6.55
+A,69,3,ev power,0.12-1,Grouped,98.4733,9.08322,6.55
+A,69,3,overall,all,Joint,94.5875,4.96823,100
+A,69,3,false alarm,all,Joint,7.2625,NaN,100
+A,69,3,missed,all,Joint,0,NaN,100
+A,69,3,overall,all,CQR,94.5,4.60816,100
+A,69,3,false alarm,all,CQR,6.225,NaN,100
+A,69,3,missed,all,CQR,0,NaN,100
+A,69,3,overall,all,Grouped,95.4875,5.16237,100
+A,69,3,false alarm,all,Grouped,7.6375,NaN,100
+A,69,3,missed,all,Grouped,0,NaN,100
+A,69,3,buses,1,Per bus,94.5875,NaN,100
+A,69,3,buses,2,Per bus,90.0875,NaN,100
+A,69,3,buses,5,Per bus,77.7375,NaN,100
+A,69,3,buses,10,Per bus,66.1375,NaN,100
+A,69,3,buses,20,Per bus,45.1625,NaN,100
+A,69,3,buses,32,Per bus,33.025,NaN,100
+A,69,3,buses,50,Per bus,20.625,NaN,100
+A,69,3,buses,68,Per bus,11.0375,NaN,100
+A,69,3,correlation,mean,errors,0.152199,12.8506,25.6158
+A,69,4,level,80,Joint,79.15,4.04917,100
+A,69,4,level,80,Per bus,0,1.75737,100
+A,69,4,level,80,Bonferroni,89.8375,5.38051,100
+A,69,4,level,90,Joint,90.2375,4.47305,100
+A,69,4,level,90,Per bus,0.725,2.29385,100
+A,69,4,level,90,Bonferroni,95.0625,5.96484,100
+A,69,4,level,95,Joint,95.75,4.94174,100
+A,69,4,level,95,Per bus,10.525,2.80236,100
+A,69,4,level,95,Bonferroni,97.725,6.5117,100
+A,69,4,level,98,Joint,98.5375,5.67652,100
+A,69,4,level,98,Per bus,41.1375,3.48396,100
+A,69,4,level,98,Bonferroni,100,Inf,100
+A,69,4,level,99,Joint,99.3625,6.48231,100
+A,69,4,level,99,Per bus,64.2375,4.04774,100
+A,69,4,level,99,Bonferroni,100,Inf,100
+A,69,4,penetration,0-0.2,Joint,97.5746,4.94174,20.1
+A,69,4,penetration,0-0.2,CQR,96.393,4.51605,20.1
+A,69,4,penetration,0-0.2,Grouped,93.7811,4.54323,20.1
+A,69,4,penetration,0.2-0.4,Joint,97.733,4.94174,19.85
+A,69,4,penetration,0.2-0.4,CQR,96.1587,4.55884,19.85
+A,69,4,penetration,0.2-0.4,Grouped,95.3401,4.75131,19.85
+A,69,4,penetration,0.4-0.6,Joint,96.7803,4.94174,19.8
+A,69,4,penetration,0.4-0.6,CQR,95.9596,4.63277,19.8
+A,69,4,penetration,0.4-0.6,Grouped,95.8965,4.98813,19.8
+A,69,4,penetration,0.6-0.8,Joint,95.3105,4.94174,19.725
+A,69,4,penetration,0.6-0.8,CQR,95.4373,4.72005,19.725
+A,69,4,penetration,0.6-0.8,Grouped,96.4512,5.18554,19.725
+A,69,4,penetration,0.8-1,Joint,91.4738,4.94174,20.525
+A,69,4,penetration,0.8-1,CQR,93.7881,4.83106,20.525
+A,69,4,penetration,0.8-1,Grouped,95.1279,5.43149,20.525
+A,69,4,base load,0.3-0.44,Joint,96.8867,4.94174,20.075
+A,69,4,base load,0.3-0.44,CQR,96.6999,4.48855,20.075
+A,69,4,base load,0.3-0.44,Grouped,96.9489,5.00015,20.075
+A,69,4,base load,0.44-0.58,Joint,96.5452,4.94174,19.9
+A,69,4,base load,0.44-0.58,CQR,95.6658,4.53291,19.9
+A,69,4,base load,0.44-0.58,Grouped,95.7915,4.95334,19.9
+A,69,4,base load,0.58-0.72,Joint,96.8831,4.94174,19.25
+A,69,4,base load,0.58-0.72,CQR,96.039,4.62855,19.25
+A,69,4,base load,0.58-0.72,Grouped,95.8442,4.95256,19.25
+A,69,4,base load,0.72-0.86,Joint,95.4795,4.94174,20.4625
+A,69,4,base load,0.72-0.86,CQR,95.4184,4.72903,20.4625
+A,69,4,base load,0.72-0.86,Grouped,94.9908,4.98568,20.4625
+A,69,4,base load,0.86-1,Joint,93.0462,4.94174,20.3125
+A,69,4,base load,0.86-1,CQR,93.9077,4.87754,20.3125
+A,69,4,base load,0.86-1,Grouped,93.0462,5.01455,20.3125
+A,69,4,ev power,0-0.01,Joint,97.7647,4.94174,44.7375
+A,69,4,ev power,0-0.01,CQR,96.3956,4.49194,44.7375
+A,69,4,ev power,0-0.01,Grouped,93.378,4.4844,44.7375
+A,69,4,ev power,0.01-0.03,Joint,97.9365,4.94174,23.625
+A,69,4,ev power,0.01-0.03,CQR,96.4021,4.5639,23.625
+A,69,4,ev power,0.01-0.03,Grouped,95.873,4.67569,23.625
+A,69,4,ev power,0.03-0.06,Joint,97.438,4.94174,15.125
+A,69,4,ev power,0.03-0.06,CQR,95.4545,4.70364,15.125
+A,69,4,ev power,0.03-0.06,Grouped,97.8512,5.08296,15.125
+A,69,4,ev power,0.06-0.12,Joint,90.0943,4.94174,10.6
+A,69,4,ev power,0.06-0.12,CQR,93.2783,4.94957,10.6
+A,69,4,ev power,0.06-0.12,Grouped,97.6415,5.81004,10.6
+A,69,4,ev power,0.12-1,Joint,77.5899,4.94174,5.9125
+A,69,4,ev power,0.12-1,CQR,89.852,5.55884,5.9125
+A,69,4,ev power,0.12-1,Grouped,97.0402,8.22216,5.9125
+A,69,4,overall,all,Joint,95.75,4.94174,100
+A,69,4,false alarm,all,Joint,7.7,NaN,100
+A,69,4,missed,all,Joint,0,NaN,100
+A,69,4,overall,all,CQR,95.5375,4.65255,100
+A,69,4,false alarm,all,CQR,7.275,NaN,100
+A,69,4,missed,all,CQR,0,NaN,100
+A,69,4,overall,all,Grouped,95.3125,4.98164,100
+A,69,4,false alarm,all,Grouped,7.575,NaN,100
+A,69,4,missed,all,Grouped,0,NaN,100
+A,69,4,buses,1,Per bus,95.2875,NaN,100
+A,69,4,buses,2,Per bus,91.3625,NaN,100
+A,69,4,buses,5,Per bus,81.275,NaN,100
+A,69,4,buses,10,Per bus,64.6125,NaN,100
+A,69,4,buses,20,Per bus,46.8,NaN,100
+A,69,4,buses,32,Per bus,28.4375,NaN,100
+A,69,4,buses,50,Per bus,16.775,NaN,100
+A,69,4,buses,68,Per bus,10.525,NaN,100
+A,69,4,correlation,mean,errors,0.140906,14.2249,24.1112
+A,69,5,level,80,Joint,80.05,4.10199,100
+A,69,5,level,80,Per bus,0,1.7763,100
+A,69,5,level,80,Bonferroni,89.025,4.96577,100
+A,69,5,level,90,Joint,90.4875,4.52754,100
+A,69,5,level,90,Per bus,0.7875,2.31719,100
+A,69,5,level,90,Bonferroni,95.6,5.70634,100
+A,69,5,level,95,Joint,95.725,5.00353,100
+A,69,5,level,95,Per bus,9.95,2.82545,100
+A,69,5,level,95,Bonferroni,98.1625,6.45474,100
+A,69,5,level,98,Joint,98.5875,5.71187,100
+A,69,5,level,98,Per bus,42.325,3.49489,100
+A,69,5,level,98,Bonferroni,100,Inf,100
+A,69,5,level,99,Joint,99.3375,6.30198,100
+A,69,5,level,99,Per bus,65.6125,3.99442,100
+A,69,5,level,99,Bonferroni,100,Inf,100
+A,69,5,penetration,0-0.2,Joint,98.1931,5.00353,20.0625
+A,69,5,penetration,0-0.2,CQR,96.8224,4.54911,20.0625
+A,69,5,penetration,0-0.2,Grouped,96.0125,4.70259,20.0625
+A,69,5,penetration,0.2-0.4,Joint,97.9849,5.00353,19.85
+A,69,5,penetration,0.2-0.4,CQR,97.3552,4.59443,19.85
+A,69,5,penetration,0.2-0.4,Grouped,96.7884,4.81532,19.85
+A,69,5,penetration,0.4-0.6,Joint,96.8214,5.00353,19.6625
+A,69,5,penetration,0.4-0.6,CQR,95.8678,4.66918,19.6625
+A,69,5,penetration,0.4-0.6,Grouped,95.6135,4.97546,19.6625
+A,69,5,penetration,0.6-0.8,Joint,94.772,5.00353,20.5625
+A,69,5,penetration,0.6-0.8,CQR,94.9544,4.78637,20.5625
+A,69,5,penetration,0.6-0.8,Grouped,95.6231,5.1181,20.5625
+A,69,5,penetration,0.8-1,Joint,90.8748,5.00353,19.8625
+A,69,5,penetration,0.8-1,CQR,94.1473,4.90741,19.8625
+A,69,5,penetration,0.8-1,Grouped,94.399,5.25582,19.8625
+A,69,5,base load,0.3-0.44,Joint,96.6016,5.00353,19.8625
+A,69,5,base load,0.3-0.44,CQR,96.224,4.49951,19.8625
+A,69,5,base load,0.3-0.44,Grouped,96.0352,4.98261,19.8625
+A,69,5,base load,0.44-0.58,Joint,96.8394,5.00353,19.775
+A,69,5,base load,0.44-0.58,CQR,96.2705,4.57701,19.775
+A,69,5,base load,0.44-0.58,Grouped,96.9659,4.97338,19.775
+A,69,5,base load,0.58-0.72,Joint,96.8362,5.00353,20.15
+A,69,5,base load,0.58-0.72,CQR,96.0298,4.69019,20.15
+A,69,5,base load,0.58-0.72,Grouped,96.8362,4.98621,20.15
+A,69,5,base load,0.72-0.86,Joint,95.7179,5.00353,19.85
+A,69,5,base load,0.72-0.86,CQR,96.2217,4.78586,19.85
+A,69,5,base load,0.72-0.86,Grouped,95.7179,4.9565,19.85
+A,69,5,base load,0.86-1,Joint,92.6949,5.00353,20.3625
+A,69,5,base load,0.86-1,CQR,94.4138,4.94923,20.3625
+A,69,5,base load,0.86-1,Grouped,92.9405,4.97092,20.3625
+A,69,5,ev power,0-0.01,Joint,97.9895,5.00353,45.3875
+A,69,5,ev power,0-0.01,CQR,97.3561,4.55367,45.3875
+A,69,5,ev power,0-0.01,Grouped,96.0617,4.69934,45.3875
+A,69,5,ev power,0.01-0.03,Joint,97.7087,5.00353,22.9125
+A,69,5,ev power,0.01-0.03,CQR,96.563,4.62358,22.9125
+A,69,5,ev power,0.01-0.03,Grouped,94.0535,4.58607,22.9125
+A,69,5,ev power,0.03-0.06,Joint,95.9322,5.00353,14.75
+A,69,5,ev power,0.03-0.06,CQR,95.678,4.73651,14.75
+A,69,5,ev power,0.03-0.06,Grouped,96.1017,5.06665,14.75
+A,69,5,ev power,0.06-0.12,Joint,91.5094,5.00353,10.6
+A,69,5,ev power,0.06-0.12,CQR,93.75,4.95225,10.6
+A,69,5,ev power,0.06-0.12,Grouped,96.816,5.66844,10.6
+A,69,5,ev power,0.12-1,Joint,78.937,5.00353,6.35
+A,69,5,ev power,0.12-1,CQR,86.0236,5.54207,6.35
+A,69,5,ev power,0.12-1,Grouped,96.063,6.96166,6.35
+A,69,5,overall,all,Joint,95.725,5.00353,100
+A,69,5,false alarm,all,Joint,7.0625,NaN,100
+A,69,5,missed,all,Joint,0,NaN,100
+A,69,5,overall,all,CQR,95.825,4.70167,100
+A,69,5,false alarm,all,CQR,6.225,NaN,100
+A,69,5,missed,all,CQR,0,NaN,100
+A,69,5,overall,all,Grouped,95.6875,4.97395,100
+A,69,5,false alarm,all,Grouped,6.925,NaN,100
+A,69,5,missed,all,Grouped,0,NaN,100
+A,69,5,buses,1,Per bus,94.4375,NaN,100
+A,69,5,buses,2,Per bus,90.7125,NaN,100
+A,69,5,buses,5,Per bus,79.4875,NaN,100
+A,69,5,buses,10,Per bus,64.4625,NaN,100
+A,69,5,buses,20,Per bus,44.2375,NaN,100
+A,69,5,buses,32,Per bus,29.725,NaN,100
+A,69,5,buses,50,Per bus,16.275,NaN,100
+A,69,5,buses,68,Per bus,9.95,NaN,100
+A,69,5,correlation,mean,errors,0.143554,14.0793,24.2728
+A,141,1,level,80,Joint,80.075,4.03693,100
+A,141,1,level,80,Per bus,0,1.66395,100
+A,141,1,level,80,Bonferroni,98.7875,7.90315,100
+A,141,1,level,90,Joint,89.6625,4.45464,100
+A,141,1,level,90,Per bus,0.15,2.19411,100
+A,141,1,level,90,Bonferroni,99.2,8.79864,100
+A,141,1,level,95,Joint,94.775,4.91242,100
+A,141,1,level,95,Per bus,8.35,2.7105,100
+A,141,1,level,95,Bonferroni,100,Inf,100
+A,141,1,level,98,Joint,98,5.75207,100
+A,141,1,level,98,Per bus,51.075,3.50253,100
+A,141,1,level,98,Bonferroni,100,Inf,100
+A,141,1,level,99,Joint,99.1625,6.65556,100
+A,141,1,level,99,Per bus,76.95,4.30403,100
+A,141,1,level,99,Bonferroni,100,Inf,100
+A,141,1,penetration,0-0.2,Joint,98.4848,4.91242,19.8
+A,141,1,penetration,0-0.2,CQR,97.4116,4.49248,19.8
+A,141,1,penetration,0-0.2,Grouped,94.3182,4.43817,19.8
+A,141,1,penetration,0.2-0.4,Joint,97.9642,4.91242,20.2625
+A,141,1,penetration,0.2-0.4,CQR,97.5324,4.56973,20.2625
+A,141,1,penetration,0.2-0.4,Grouped,95.4966,4.62886,20.2625
+A,141,1,penetration,0.4-0.6,Joint,96.0615,4.91242,20.3125
+A,141,1,penetration,0.4-0.6,CQR,95.5077,4.66169,20.3125
+A,141,1,penetration,0.4-0.6,Grouped,95.3231,4.92134,20.3125
+A,141,1,penetration,0.6-0.8,Joint,92.7673,4.91242,19.875
+A,141,1,penetration,0.6-0.8,CQR,93.7736,4.79216,19.875
+A,141,1,penetration,0.6-0.8,Grouped,95.7862,5.29177,19.875
+A,141,1,penetration,0.8-1,Joint,88.481,4.91242,19.75
+A,141,1,penetration,0.8-1,CQR,91.4557,4.95891,19.75
+A,141,1,penetration,0.8-1,Grouped,92.6582,5.52502,19.75
+A,141,1,base load,0.3-0.44,Joint,95.8546,4.91242,19.6
+A,141,1,base load,0.3-0.44,CQR,95.3444,4.62691,19.6
+A,141,1,base load,0.3-0.44,Grouped,96.301,4.95162,19.6
+A,141,1,base load,0.44-0.58,Joint,95.4574,4.91242,19.8125
+A,141,1,base load,0.44-0.58,CQR,95.836,4.64673,19.8125
+A,141,1,base load,0.44-0.58,Grouped,96.6562,4.97893,19.8125
+A,141,1,base load,0.58-0.72,Joint,94.1975,4.91242,20.25
+A,141,1,base load,0.58-0.72,CQR,96.0494,4.65341,20.25
+A,141,1,base load,0.58-0.72,Grouped,94.5062,4.95678,20.25
+A,141,1,base load,0.72-0.86,Joint,95.3387,4.91242,20.1125
+A,141,1,base load,0.72-0.86,CQR,95.6495,4.70276,20.1125
+A,141,1,base load,0.72-0.86,Grouped,94.4065,4.91343,20.1125
+A,141,1,base load,0.86-1,Joint,93.0779,4.91242,20.225
+A,141,1,base load,0.86-1,CQR,92.8925,4.83817,20.225
+A,141,1,base load,0.86-1,Grouped,91.8418,4.99544,20.225
+A,141,1,ev power,0-0.01,Joint,98.393,4.91242,44.3375
+A,141,1,ev power,0-0.01,CQR,97.5754,4.47142,44.3375
+A,141,1,ev power,0-0.01,Grouped,94.3614,4.41398,44.3375
+A,141,1,ev power,0.01-0.03,Joint,98.4456,4.91242,24.125
+A,141,1,ev power,0.01-0.03,CQR,97.5648,4.5628,24.125
+A,141,1,ev power,0.01-0.03,Grouped,93.5233,4.40719,24.125
+A,141,1,ev power,0.03-0.06,Joint,96.3351,4.91242,14.325
+A,141,1,ev power,0.03-0.06,CQR,95.637,4.73105,14.325
+A,141,1,ev power,0.03-0.06,Grouped,96.6841,4.97623,14.325
+A,141,1,ev power,0.06-0.12,Joint,89.8104,4.91242,10.55
+A,141,1,ev power,0.06-0.12,CQR,89.5735,5.02195,10.55
+A,141,1,ev power,0.06-0.12,Grouped,94.9052,5.40361,10.55
+A,141,1,ev power,0.12-1,Joint,61.9137,4.91242,6.6625
+A,141,1,ev power,0.12-1,CQR,78.0488,6.05408,6.6625
+A,141,1,ev power,0.12-1,Grouped,96.9981,9.84689,6.6625
+A,141,1,overall,all,Joint,94.775,4.91242,100
+A,141,1,false alarm,all,Joint,4.9875,NaN,100
+A,141,1,missed,all,Joint,0.0125,NaN,100
+A,141,1,overall,all,CQR,95.15,4.69418,100
+A,141,1,false alarm,all,CQR,4.8625,NaN,100
+A,141,1,missed,all,CQR,0.025,NaN,100
+A,141,1,overall,all,Grouped,94.725,4.95926,100
+A,141,1,false alarm,all,Grouped,5.15,NaN,100
+A,141,1,missed,all,Grouped,0.0125,NaN,100
+A,141,1,buses,1,Per bus,94.3875,NaN,100
+A,141,1,buses,2,Per bus,91.3,NaN,100
+A,141,1,buses,5,Per bus,84.1375,NaN,100
+A,141,1,buses,10,Per bus,74.65,NaN,100
+A,141,1,buses,20,Per bus,58.325,NaN,100
+A,141,1,buses,32,Per bus,47.6125,NaN,100
+A,141,1,buses,50,Per bus,35.425,NaN,100
+A,141,1,buses,68,Per bus,25.6,NaN,100
+A,141,1,buses,100,Per bus,14.225,NaN,100
+A,141,1,buses,140,Per bus,8.35,NaN,100
+A,141,1,correlation,mean,errors,0.403888,5.4633,42.438
+A,141,2,level,80,Joint,80.0375,4.10671,100
+A,141,2,level,80,Per bus,0,1.70677,100
+A,141,2,level,80,Bonferroni,98.5375,7.96627,100
+A,141,2,level,90,Joint,89.7625,4.54252,100
+A,141,2,level,90,Per bus,0.125,2.24095,100
+A,141,2,level,90,Bonferroni,99.3625,9.96003,100
+A,141,2,level,95,Joint,94.9,5.05678,100
+A,141,2,level,95,Per bus,8.325,2.76205,100
+A,141,2,level,95,Bonferroni,100,Inf,100
+A,141,2,level,98,Joint,97.575,5.77334,100
+A,141,2,level,98,Per bus,46.65,3.48003,100
+A,141,2,level,98,Bonferroni,100,Inf,100
+A,141,2,level,99,Joint,98.5625,6.39128,100
+A,141,2,level,99,Per bus,73.025,4.12776,100
+A,141,2,level,99,Bonferroni,100,Inf,100
+A,141,2,penetration,0-0.2,Joint,99.2509,5.05678,20.025
+A,141,2,penetration,0-0.2,CQR,96.7541,4.38197,20.025
+A,141,2,penetration,0-0.2,Grouped,95.0062,4.41477,20.025
+A,141,2,penetration,0.2-0.4,Joint,97.7792,5.05678,19.7
+A,141,2,penetration,0.2-0.4,CQR,96.066,4.448,19.7
+A,141,2,penetration,0.2-0.4,Grouped,94.8604,4.6218,19.7
+A,141,2,penetration,0.4-0.6,Joint,96.0169,5.05678,20.7125
+A,141,2,penetration,0.4-0.6,CQR,95.7151,4.55145,20.7125
+A,141,2,penetration,0.4-0.6,Grouped,94.9306,4.8322,20.7125
+A,141,2,penetration,0.6-0.8,Joint,92.238,5.05678,19.325
+A,141,2,penetration,0.6-0.8,CQR,93.0142,4.72838,19.325
+A,141,2,penetration,0.6-0.8,Grouped,94.1785,5.14833,19.325
+A,141,2,penetration,0.8-1,Joint,89.1909,5.05678,20.2375
+A,141,2,penetration,0.8-1,CQR,90.9203,4.82308,20.2375
+A,141,2,penetration,0.8-1,Grouped,92.2792,5.26695,20.2375
+A,141,2,base load,0.3-0.44,Joint,95.4545,5.05678,20.35
+A,141,2,base load,0.3-0.44,CQR,95.086,4.53181,20.35
+A,141,2,base load,0.3-0.44,Grouped,96.1916,4.82448,20.35
+A,141,2,base load,0.44-0.58,Joint,96.1298,5.05678,20.025
+A,141,2,base load,0.44-0.58,CQR,94.7566,4.54153,20.025
+A,141,2,base load,0.44-0.58,Grouped,96.5044,4.84832,20.025
+A,141,2,base load,0.58-0.72,Joint,93.884,5.05678,19.825
+A,141,2,base load,0.58-0.72,CQR,93.7579,4.5788,19.825
+A,141,2,base load,0.58-0.72,Grouped,93.6948,4.90392,19.825
+A,141,2,base load,0.72-0.86,Joint,95.5205,5.05678,19.8125
+A,141,2,base load,0.72-0.86,CQR,95.2681,4.60293,19.8125
+A,141,2,base load,0.72-0.86,Grouped,94.3849,4.85472,19.8125
+A,141,2,base load,0.86-1,Joint,93.4959,5.05678,19.9875
+A,141,2,base load,0.86-1,CQR,93.621,4.67756,19.9875
+A,141,2,base load,0.86-1,Grouped,90.4315,4.85071,19.9875
+A,141,2,ev power,0-0.01,Joint,98.9997,5.05678,44.9875
+A,141,2,ev power,0-0.01,CQR,97.1381,4.35906,44.9875
+A,141,2,ev power,0-0.01,Grouped,94.3595,4.37186,44.9875
+A,141,2,ev power,0.01-0.03,Joint,98.5173,5.05678,22.7625
+A,141,2,ev power,0.01-0.03,CQR,95.9912,4.44303,22.7625
+A,141,2,ev power,0.01-0.03,Grouped,93.52,4.5288,22.7625
+A,141,2,ev power,0.03-0.06,Joint,97.2904,5.05678,14.7625
+A,141,2,ev power,0.03-0.06,CQR,94.8349,4.58918,14.7625
+A,141,2,ev power,0.03-0.06,Grouped,95.0042,4.76288,14.7625
+A,141,2,ev power,0.06-0.12,Joint,88.8235,5.05678,10.625
+A,141,2,ev power,0.06-0.12,CQR,88.5882,4.87861,10.625
+A,141,2,ev power,0.06-0.12,Grouped,95.5294,5.7608,10.625
+A,141,2,ev power,0.12-1,Joint,60.2914,5.05678,6.8625
+A,141,2,ev power,0.12-1,CQR,80.6922,6.09237,6.8625
+A,141,2,ev power,0.12-1,Grouped,92.3497,7.918,6.8625
+A,141,2,overall,all,Joint,94.9,5.05678,100
+A,141,2,false alarm,all,Joint,5.425,NaN,100
+A,141,2,missed,all,Joint,0.0125,NaN,100
+A,141,2,overall,all,CQR,94.5,4.58629,100
+A,141,2,false alarm,all,CQR,4.8,NaN,100
+A,141,2,missed,all,CQR,0,NaN,100
+A,141,2,overall,all,Grouped,94.25,4.85624,100
+A,141,2,false alarm,all,Grouped,5.1875,NaN,100
+A,141,2,missed,all,Grouped,0,NaN,100
+A,141,2,buses,1,Per bus,94.7125,NaN,100
+A,141,2,buses,2,Per bus,90.65,NaN,100
+A,141,2,buses,5,Per bus,82.175,NaN,100
+A,141,2,buses,10,Per bus,71.1125,NaN,100
+A,141,2,buses,20,Per bus,57.55,NaN,100
+A,141,2,buses,32,Per bus,44.625,NaN,100
+A,141,2,buses,50,Per bus,31.1375,NaN,100
+A,141,2,buses,68,Per bus,25.4625,NaN,100
+A,141,2,buses,100,Per bus,15.875,NaN,100
+A,141,2,buses,140,Per bus,8.325,NaN,100
+A,141,2,correlation,mean,errors,0.387766,5.88459,40.7927
+A,141,3,level,80,Joint,78.2125,3.99979,100
+A,141,3,level,80,Per bus,0,1.68391,100
+A,141,3,level,80,Bonferroni,97.45,6.60859,100
+A,141,3,level,90,Joint,89.375,4.45543,100
+A,141,3,level,90,Per bus,0.225,2.21341,100
+A,141,3,level,90,Bonferroni,98.3125,7.27053,100
+A,141,3,level,95,Joint,94.8625,5.00006,100
+A,141,3,level,95,Per bus,7.5625,2.72902,100
+A,141,3,level,95,Bonferroni,100,Inf,100
+A,141,3,level,98,Joint,98.0625,5.92893,100
+A,141,3,level,98,Per bus,46.075,3.50561,100
+A,141,3,level,98,Bonferroni,100,Inf,100
+A,141,3,level,99,Joint,99.175,7.05521,100
+A,141,3,level,99,Per bus,72.8875,4.21462,100
+A,141,3,level,99,Bonferroni,100,Inf,100
+A,141,3,penetration,0-0.2,Joint,98.9467,5.00006,20.175
+A,141,3,penetration,0-0.2,CQR,98.0793,4.65619,20.175
+A,141,3,penetration,0-0.2,Grouped,94.4238,4.39505,20.175
+A,141,3,penetration,0.2-0.4,Joint,97.7528,5.00006,20.025
+A,141,3,penetration,0.2-0.4,CQR,97.0662,4.73633,20.025
+A,141,3,penetration,0.2-0.4,Grouped,94.3196,4.5873,20.025
+A,141,3,penetration,0.4-0.6,Joint,96.3331,5.00006,20.1125
+A,141,3,penetration,0.4-0.6,CQR,95.4009,4.89975,20.1125
+A,141,3,penetration,0.4-0.6,Grouped,95.463,4.92475,20.1125
+A,141,3,penetration,0.6-0.8,Joint,92.4492,5.00006,19.7
+A,141,3,penetration,0.6-0.8,CQR,94.4162,5.04591,19.7
+A,141,3,penetration,0.6-0.8,Grouped,93.8452,5.13162,19.7
+A,141,3,penetration,0.8-1,Joint,88.743,5.00006,19.9875
+A,141,3,penetration,0.8-1,CQR,92.1201,5.28599,19.9875
+A,141,3,penetration,0.8-1,Grouped,92.8705,5.34943,19.9875
+A,141,3,base load,0.3-0.44,Joint,96.4419,5.00006,20.025
+A,141,3,base load,0.3-0.44,CQR,96.2547,4.95704,20.025
+A,141,3,base load,0.3-0.44,Grouped,96.3795,4.87025,20.025
+A,141,3,base load,0.44-0.58,Joint,95.286,5.00006,19.8875
+A,141,3,base load,0.44-0.58,CQR,96.9202,4.89764,19.8875
+A,141,3,base load,0.44-0.58,Grouped,95.6003,4.89291,19.8875
+A,141,3,base load,0.58-0.72,Joint,94.5409,5.00006,20.15
+A,141,3,base load,0.58-0.72,CQR,95.3474,4.89584,20.15
+A,141,3,base load,0.58-0.72,Grouped,94.7891,4.90342,20.15
+A,141,3,base load,0.72-0.86,Joint,94.015,5.00006,20.05
+A,141,3,base load,0.72-0.86,CQR,95.3865,4.90563,20.05
+A,141,3,base load,0.72-0.86,Grouped,91.9576,4.84754,20.05
+A,141,3,base load,0.86-1,Joint,94.0289,5.00006,19.8875
+A,141,3,base load,0.86-1,CQR,93.2118,4.96354,19.8875
+A,141,3,base load,0.86-1,Grouped,92.2062,4.86551,19.8875
+A,141,3,ev power,0-0.01,Joint,99.1238,5.00006,44.225
+A,141,3,ev power,0-0.01,CQR,97.7954,4.64807,44.225
+A,141,3,ev power,0-0.01,Grouped,93.4992,4.33605,44.225
+A,141,3,ev power,0.01-0.03,Joint,97.5786,5.00006,24.2625
+A,141,3,ev power,0.01-0.03,CQR,97.0634,4.74051,24.2625
+A,141,3,ev power,0.01-0.03,Grouped,94.2813,4.50317,24.2625
+A,141,3,ev power,0.03-0.06,Joint,95.9799,5.00006,14.925
+A,141,3,ev power,0.03-0.06,CQR,95.3936,4.95688,14.925
+A,141,3,ev power,0.03-0.06,Grouped,95.7286,4.95666,14.925
+A,141,3,ev power,0.06-0.12,Joint,88.7393,5.00006,10.2125
+A,141,3,ev power,0.06-0.12,CQR,89.8409,5.37689,10.2125
+A,141,3,ev power,0.06-0.12,Grouped,94.492,5.65759,10.2125
+A,141,3,ev power,0.12-1,Joint,62.1569,5.00006,6.375
+A,141,3,ev power,0.12-1,CQR,81.7647,6.73217,6.375
+A,141,3,ev power,0.12-1,Grouped,94.5098,8.59894,6.375
+A,141,3,overall,all,Joint,94.8625,5.00006,100
+A,141,3,false alarm,all,Joint,4.5625,NaN,100
+A,141,3,missed,all,Joint,0.0125,NaN,100
+A,141,3,overall,all,CQR,95.425,4.92388,100
+A,141,3,false alarm,all,CQR,5.075,NaN,100
+A,141,3,missed,all,CQR,0.0125,NaN,100
+A,141,3,overall,all,Grouped,94.1875,4.87594,100
+A,141,3,false alarm,all,Grouped,4.4,NaN,100
+A,141,3,missed,all,Grouped,0,NaN,100
+A,141,3,buses,1,Per bus,94.5,NaN,100
+A,141,3,buses,2,Per bus,92.3125,NaN,100
+A,141,3,buses,5,Per bus,87.225,NaN,100
+A,141,3,buses,10,Per bus,74.15,NaN,100
+A,141,3,buses,20,Per bus,57.5625,NaN,100
+A,141,3,buses,32,Per bus,46.5875,NaN,100
+A,141,3,buses,50,Per bus,32.3875,NaN,100
+A,141,3,buses,68,Per bus,23.8,NaN,100
+A,141,3,buses,100,Per bus,13.9125,NaN,100
+A,141,3,buses,140,Per bus,7.5625,NaN,100
+A,141,3,correlation,mean,errors,0.392099,5.77154,41.2408
+A,141,4,level,80,Joint,81.3,4.06674,100
+A,141,4,level,80,Per bus,0,1.69577,100
+A,141,4,level,80,Bonferroni,99.175,8.80245,100
+A,141,4,level,90,Joint,89.975,4.47691,100
+A,141,4,level,90,Per bus,0.225,2.23011,100
+A,141,4,level,90,Bonferroni,99.6625,9.68105,100
+A,141,4,level,95,Joint,94.825,4.97662,100
+A,141,4,level,95,Per bus,9.2375,2.7622,100
+A,141,4,level,95,Bonferroni,100,Inf,100
+A,141,4,level,98,Joint,97.8125,5.78948,100
+A,141,4,level,98,Per bus,51.325,3.54547,100
+A,141,4,level,98,Bonferroni,100,Inf,100
+A,141,4,level,99,Joint,98.875,6.62002,100
+A,141,4,level,99,Per bus,78.325,4.24846,100
+A,141,4,level,99,Bonferroni,100,Inf,100
+A,141,4,penetration,0-0.2,Joint,97.8166,4.97662,20.0375
+A,141,4,penetration,0-0.2,CQR,96.8185,4.43569,20.0375
+A,141,4,penetration,0-0.2,Grouped,95.0717,4.47518,20.0375
+A,141,4,penetration,0.2-0.4,Joint,97.7764,4.97662,20.2375
+A,141,4,penetration,0.2-0.4,CQR,95.491,4.512,20.2375
+A,141,4,penetration,0.2-0.4,Grouped,95.1204,4.65685,20.2375
+A,141,4,penetration,0.4-0.6,Joint,96.243,4.97662,19.9625
+A,141,4,penetration,0.4-0.6,CQR,95.8046,4.63253,19.9625
+A,141,4,penetration,0.4-0.6,Grouped,96.9317,4.90945,19.9625
+A,141,4,penetration,0.6-0.8,Joint,93.4457,4.97662,20.025
+A,141,4,penetration,0.6-0.8,CQR,93.4457,4.78866,20.025
+A,141,4,penetration,0.6-0.8,Grouped,95.6929,5.17657,20.025
+A,141,4,penetration,0.8-1,Joint,88.727,4.97662,19.7375
+A,141,4,penetration,0.8-1,CQR,92.2103,4.97872,19.7375
+A,141,4,penetration,0.8-1,Grouped,94.6802,5.45075,19.7375
+A,141,4,base load,0.3-0.44,Joint,96.2356,4.97662,20.5875
+A,141,4,base load,0.3-0.44,CQR,95.507,4.62093,20.5875
+A,141,4,base load,0.3-0.44,Grouped,96.5999,4.94539,20.5875
+A,141,4,base load,0.44-0.58,Joint,95.5084,4.97662,20.0375
+A,141,4,base load,0.44-0.58,CQR,95.0717,4.56131,20.0375
+A,141,4,base load,0.44-0.58,Grouped,96.5066,4.90723,20.0375
+A,141,4,base load,0.58-0.72,Joint,95.3295,4.97662,19.5375
+A,141,4,base load,0.58-0.72,CQR,94.0499,4.6083,19.5375
+A,141,4,base load,0.58-0.72,Grouped,95.5854,4.9095,19.5375
+A,141,4,base load,0.72-0.86,Joint,94.6372,4.97662,19.8125
+A,141,4,base load,0.72-0.86,CQR,94.8265,4.71228,19.8125
+A,141,4,base load,0.72-0.86,Grouped,95.0789,4.95486,19.8125
+A,141,4,base load,0.86-1,Joint,92.3845,4.97662,20.025
+A,141,4,base load,0.86-1,CQR,94.3196,4.83902,20.025
+A,141,4,base load,0.86-1,Grouped,93.6954,4.94056,20.025
+A,141,4,ev power,0-0.01,Joint,98.8144,4.97662,45.3375
+A,141,4,ev power,0-0.01,CQR,97.2705,4.43271,45.3375
+A,141,4,ev power,0-0.01,Grouped,95.6162,4.42939,45.3375
+A,141,4,ev power,0.01-0.03,Joint,98.3234,4.97662,23.1125
+A,141,4,ev power,0.01-0.03,CQR,96.3764,4.51531,23.1125
+A,141,4,ev power,0.01-0.03,Grouped,95.3488,4.57497,23.1125
+A,141,4,ev power,0.03-0.06,Joint,96.5459,4.97662,14.8375
+A,141,4,ev power,0.03-0.06,CQR,94.9452,4.6991,14.8375
+A,141,4,ev power,0.03-0.06,Grouped,95.8719,4.88332,14.8375
+A,141,4,ev power,0.06-0.12,Joint,87.2093,4.97662,10.75
+A,141,4,ev power,0.06-0.12,CQR,90,5.07868,10.75
+A,141,4,ev power,0.06-0.12,Grouped,95,5.68202,10.75
+A,141,4,ev power,0.12-1,Joint,60.3774,4.97662,5.9625
+A,141,4,ev power,0.12-1,CQR,77.5681,6.23601,5.9625
+A,141,4,ev power,0.12-1,Grouped,95.1782,8.90058,5.9625
+A,141,4,overall,all,Joint,94.825,4.97662,100
+A,141,4,false alarm,all,Joint,4.8625,NaN,100
+A,141,4,missed,all,Joint,0.025,NaN,100
+A,141,4,overall,all,CQR,94.7625,4.66829,100
+A,141,4,false alarm,all,CQR,4.9625,NaN,100
+A,141,4,missed,all,CQR,0,NaN,100
+A,141,4,overall,all,Grouped,95.5,4.93164,100
+A,141,4,false alarm,all,Grouped,4.6625,NaN,100
+A,141,4,missed,all,Grouped,0,NaN,100
+A,141,4,buses,1,Per bus,95.1,NaN,100
+A,141,4,buses,2,Per bus,91.1,NaN,100
+A,141,4,buses,5,Per bus,82.6875,NaN,100
+A,141,4,buses,10,Per bus,73.525,NaN,100
+A,141,4,buses,20,Per bus,58.3125,NaN,100
+A,141,4,buses,32,Per bus,48.1375,NaN,100
+A,141,4,buses,50,Per bus,37.2625,NaN,100
+A,141,4,buses,68,Per bus,27.8625,NaN,100
+A,141,4,buses,100,Per bus,17.875,NaN,100
+A,141,4,buses,140,Per bus,9.2375,NaN,100
+A,141,4,correlation,mean,errors,0.404826,5.43181,42.5599
+A,141,5,level,80,Joint,80.7,3.96567,100
+A,141,5,level,80,Per bus,0,1.66939,100
+A,141,5,level,80,Bonferroni,97.325,6.13083,100
+A,141,5,level,90,Joint,90.125,4.41128,100
+A,141,5,level,90,Per bus,0.0875,2.20234,100
+A,141,5,level,90,Bonferroni,98.1875,6.78262,100
+A,141,5,level,95,Joint,95.625,5.02434,100
+A,141,5,level,95,Per bus,9.6,2.74174,100
+A,141,5,level,95,Bonferroni,100,Inf,100
+A,141,5,level,98,Joint,98.275,5.93737,100
+A,141,5,level,98,Per bus,53.1,3.55227,100
+A,141,5,level,98,Bonferroni,100,Inf,100
+A,141,5,level,99,Joint,99.1375,6.8699,100
+A,141,5,level,99,Per bus,77.35,4.24498,100
+A,141,5,level,99,Bonferroni,100,Inf,100
+A,141,5,penetration,0-0.2,Joint,99.5755,5.02434,20.6125
+A,141,5,penetration,0-0.2,CQR,98.3626,4.54282,20.6125
+A,141,5,penetration,0-0.2,Grouped,96.2401,4.38869,20.6125
+A,141,5,penetration,0.2-0.4,Joint,98.1273,5.02434,20.025
+A,141,5,penetration,0.2-0.4,CQR,96.6916,4.60705,20.025
+A,141,5,penetration,0.2-0.4,Grouped,96.5044,4.58672,20.025
+A,141,5,penetration,0.4-0.6,Joint,96.2802,5.02434,20.1625
+A,141,5,penetration,0.4-0.6,CQR,95.5363,4.72962,20.1625
+A,141,5,penetration,0.4-0.6,Grouped,96.1562,4.81428,20.1625
+A,141,5,penetration,0.6-0.8,Joint,93.8025,5.02434,19.3625
+A,141,5,penetration,0.6-0.8,CQR,94.1898,4.89741,19.3625
+A,141,5,penetration,0.6-0.8,Grouped,94.8354,4.99472,19.3625
+A,141,5,penetration,0.8-1,Joint,90.1071,5.02434,19.8375
+A,141,5,penetration,0.8-1,CQR,92.3756,5.12763,19.8375
+A,141,5,penetration,0.8-1,Grouped,93.8248,5.2184,19.8375
+A,141,5,base load,0.3-0.44,Joint,96.5256,5.02434,19.7875
+A,141,5,base load,0.3-0.44,CQR,95.6412,4.77503,19.7875
+A,141,5,base load,0.3-0.44,Grouped,97.031,4.80105,19.7875
+A,141,5,base load,0.44-0.58,Joint,96.5159,5.02434,20.45
+A,141,5,base load,0.44-0.58,CQR,96.6381,4.73352,20.45
+A,141,5,base load,0.44-0.58,Grouped,96.7604,4.8069,20.45
+A,141,5,base load,0.58-0.72,Joint,95.2842,5.02434,19.35
+A,141,5,base load,0.58-0.72,CQR,94.9612,4.70169,19.35
+A,141,5,base load,0.58-0.72,Grouped,95.4134,4.79381,19.35
+A,141,5,base load,0.72-0.86,Joint,95.2411,5.02434,19.9625
+A,141,5,base load,0.72-0.86,CQR,94.928,4.74263,19.9625
+A,141,5,base load,0.72-0.86,Grouped,95.1158,4.7715,19.9625
+A,141,5,base load,0.86-1,Joint,94.5599,5.02434,20.45
+A,141,5,base load,0.86-1,CQR,95.11,4.93215,20.45
+A,141,5,base load,0.86-1,Grouped,93.3374,4.80665,20.45
+A,141,5,ev power,0-0.01,Joint,99.3629,5.02434,45.125
+A,141,5,ev power,0-0.01,CQR,97.4792,4.49227,45.125
+A,141,5,ev power,0-0.01,Grouped,95.9557,4.3345,45.125
+A,141,5,ev power,0.01-0.03,Joint,99.1242,5.02434,24.2625
+A,141,5,ev power,0.01-0.03,CQR,96.9088,4.59232,24.2625
+A,141,5,ev power,0.01-0.03,Grouped,95.7239,4.50846,24.2625
+A,141,5,ev power,0.03-0.06,Joint,96.5004,5.02434,14.2875
+A,141,5,ev power,0.03-0.06,CQR,94.7507,4.83872,14.2875
+A,141,5,ev power,0.03-0.06,Grouped,95.0131,4.89639,14.2875
+A,141,5,ev power,0.06-0.12,Joint,89.2944,5.02434,10.275
+A,141,5,ev power,0.06-0.12,CQR,90.0243,5.26491,10.275
+A,141,5,ev power,0.06-0.12,Grouped,95.0122,5.52153,10.275
+A,141,5,ev power,0.12-1,Joint,62.3967,5.02434,6.05
+A,141,5,ev power,0.12-1,CQR,85.5372,6.68365,6.05
+A,141,5,ev power,0.12-1,Grouped,93.595,7.92352,6.05
+A,141,5,overall,all,Joint,95.625,5.02434,100
+A,141,5,false alarm,all,Joint,5.1,NaN,100
+A,141,5,missed,all,Joint,0,NaN,100
+A,141,5,overall,all,CQR,95.4625,4.77801,100
+A,141,5,false alarm,all,CQR,5.3125,NaN,100
+A,141,5,missed,all,CQR,0,NaN,100
+A,141,5,overall,all,Grouped,95.525,4.79609,100
+A,141,5,false alarm,all,Grouped,4.8875,NaN,100
+A,141,5,missed,all,Grouped,0,NaN,100
+A,141,5,buses,1,Per bus,95.4625,NaN,100
+A,141,5,buses,2,Per bus,92.675,NaN,100
+A,141,5,buses,5,Per bus,85.65,NaN,100
+A,141,5,buses,10,Per bus,79.5125,NaN,100
+A,141,5,buses,20,Per bus,66.7625,NaN,100
+A,141,5,buses,32,Per bus,56.45,NaN,100
+A,141,5,buses,50,Per bus,40.0625,NaN,100
+A,141,5,buses,68,Per bus,30.3,NaN,100
+A,141,5,buses,100,Per bus,16.6875,NaN,100
+A,141,5,buses,140,Per bus,9.6,NaN,100
+A,141,5,correlation,mean,errors,0.39313,5.72907,41.4053
+A,533,1,level,80,Joint,81.05,5.19892,100
+A,533,1,level,80,Per bus,0,1.62359,100
+A,533,1,level,80,Bonferroni,100,Inf,100
+A,533,1,level,90,Joint,89.825,5.57756,100
+A,533,1,level,90,Per bus,0,2.18493,100
+A,533,1,level,90,Bonferroni,100,Inf,100
+A,533,1,level,95,Joint,95.4125,6.13512,100
+A,533,1,level,95,Per bus,0,2.78975,100
+A,533,1,level,95,Bonferroni,100,Inf,100
+A,533,1,level,98,Joint,98.0625,6.96422,100
+A,533,1,level,98,Per bus,1.9375,3.75917,100
+A,533,1,level,98,Bonferroni,100,Inf,100
+A,533,1,level,99,Joint,98.975,8.42837,100
+A,533,1,level,99,Per bus,17.15,4.78802,100
+A,533,1,level,99,Bonferroni,100,Inf,100
+A,533,1,penetration,0-0.2,Joint,98.6445,6.13512,20.2875
+A,533,1,penetration,0-0.2,CQR,97.8435,5.08356,20.2875
+A,533,1,penetration,0-0.2,Grouped,94.5779,5.61001,20.2875
+A,533,1,penetration,0.2-0.4,Joint,98.6658,6.13512,19.675
+A,533,1,penetration,0.2-0.4,CQR,97.5222,5.20781,19.675
+A,533,1,penetration,0.2-0.4,Grouped,95.2351,5.81836,19.675
+A,533,1,penetration,0.4-0.6,Joint,96.4286,6.13512,19.95
+A,533,1,penetration,0.4-0.6,CQR,95.4261,5.40354,19.95
+A,533,1,penetration,0.4-0.6,Grouped,95.6767,6.20296,19.95
+A,533,1,penetration,0.6-0.8,Joint,93.5323,6.13512,20.1
+A,533,1,penetration,0.6-0.8,CQR,93.9055,5.63187,20.1
+A,533,1,penetration,0.6-0.8,Grouped,94.9005,6.57681,20.1
+A,533,1,penetration,0.8-1,Joint,89.8061,6.13512,19.9875
+A,533,1,penetration,0.8-1,CQR,91.4321,5.93071,19.9875
+A,533,1,penetration,0.8-1,Grouped,93.8712,6.96039,19.9875
+A,533,1,base load,0.3-0.44,Joint,94.3325,6.13512,19.85
+A,533,1,base load,0.3-0.44,CQR,94.9622,5.44324,19.85
+A,533,1,base load,0.3-0.44,Grouped,94.3325,6.247,19.85
+A,533,1,base load,0.44-0.58,Joint,95.202,6.13512,19.8
+A,533,1,base load,0.44-0.58,CQR,95.202,5.4409,19.8
+A,533,1,base load,0.44-0.58,Grouped,94.7601,6.26732,19.8
+A,533,1,base load,0.58-0.72,Joint,95.9534,6.13512,20.3875
+A,533,1,base load,0.58-0.72,CQR,95.6468,5.43093,20.3875
+A,533,1,base load,0.58-0.72,Grouped,95.3403,6.20902,20.3875
+A,533,1,base load,0.72-0.86,Joint,95.3951,6.13512,20.0875
+A,533,1,base load,0.72-0.86,CQR,95.3329,5.47914,20.0875
+A,533,1,base load,0.72-0.86,Grouped,94.524,6.23589,20.0875
+A,533,1,base load,0.86-1,Joint,96.1635,6.13512,19.875
+A,533,1,base load,0.86-1,CQR,94.9686,5.46286,19.875
+A,533,1,base load,0.86-1,Grouped,95.283,6.20917,19.875
+A,533,1,ev power,0-0.01,Joint,98.4436,6.13512,44.975
+A,533,1,ev power,0-0.01,CQR,97.2485,5.06649,44.975
+A,533,1,ev power,0-0.01,Grouped,93.4408,5.55049,44.975
+A,533,1,ev power,0.01-0.03,Joint,98.7315,6.13512,23.65
+A,533,1,ev power,0.01-0.03,CQR,97.8858,5.23544,23.65
+A,533,1,ev power,0.01-0.03,Grouped,96.5116,5.80491,23.65
+A,533,1,ev power,0.03-0.06,Joint,97.5192,6.13512,14.6125
+A,533,1,ev power,0.03-0.06,CQR,94.7819,5.5472,14.6125
+A,533,1,ev power,0.03-0.06,Grouped,95.5518,5.89657,14.6125
+A,533,1,ev power,0.06-0.12,Joint,89.1656,6.13512,10.0375
+A,533,1,ev power,0.06-0.12,CQR,90.2864,6.10646,10.0375
+A,533,1,ev power,0.06-0.12,Grouped,95.2677,6.92354,10.0375
+A,533,1,ev power,0.12-1,Joint,68.2156,6.13512,6.725
+A,533,1,ev power,0.12-1,CQR,80.6691,7.59879,6.725
+A,533,1,ev power,0.12-1,Grouped,96.2825,12.0112,6.725
+A,533,1,overall,all,Joint,95.4125,6.13512,100
+A,533,1,false alarm,all,Joint,0.7625,NaN,100
+A,533,1,missed,all,Joint,0.0375,NaN,100
+A,533,1,overall,all,CQR,95.225,5.45138,100
+A,533,1,false alarm,all,CQR,1.775,NaN,100
+A,533,1,missed,all,CQR,0.0125,NaN,100
+A,533,1,overall,all,Grouped,94.85,6.23353,100
+A,533,1,false alarm,all,Grouped,1.9,NaN,100
+A,533,1,missed,all,Grouped,0,NaN,100
+A,533,1,buses,1,Per bus,94.825,NaN,100
+A,533,1,buses,2,Per bus,91.7125,NaN,100
+A,533,1,buses,5,Per bus,83.7,NaN,100
+A,533,1,buses,10,Per bus,76.0375,NaN,100
+A,533,1,buses,20,Per bus,62.9875,NaN,100
+A,533,1,buses,32,Per bus,47.9,NaN,100
+A,533,1,buses,50,Per bus,31.0875,NaN,100
+A,533,1,buses,68,Per bus,18.2125,NaN,100
+A,533,1,buses,100,Per bus,7.5125,NaN,100
+A,533,1,buses,140,Per bus,2.8875,NaN,100
+A,533,1,buses,200,Per bus,0.575,NaN,100
+A,533,1,buses,300,Per bus,0.0375,NaN,100
+A,533,1,buses,532,Per bus,0,NaN,100
+A,533,1,correlation,mean,errors,0.262679,7.65099,35.9254
+A,533,2,level,80,Joint,79.05,4.72767,100
+A,533,2,level,80,Per bus,0,1.60748,100
+A,533,2,level,80,Bonferroni,100,Inf,100
+A,533,2,level,90,Joint,89.0875,5.17075,100
+A,533,2,level,90,Per bus,0,2.1689,100
+A,533,2,level,90,Bonferroni,100,Inf,100
+A,533,2,level,95,Joint,93.8625,5.58839,100
+A,533,2,level,95,Per bus,0,2.81033,100
+A,533,2,level,95,Bonferroni,100,Inf,100
+A,533,2,level,98,Joint,97.9125,7.18827,100
+A,533,2,level,98,Per bus,2.0625,3.84507,100
+A,533,2,level,98,Bonferroni,100,Inf,100
+A,533,2,level,99,Joint,98.8375,8.64853,100
+A,533,2,level,99,Per bus,17.1125,4.79106,100
+A,533,2,level,99,Bonferroni,100,Inf,100
+A,533,2,penetration,0-0.2,Joint,98.7429,5.58839,19.8875
+A,533,2,penetration,0-0.2,CQR,96.7945,4.78147,19.8875
+A,533,2,penetration,0-0.2,Grouped,94.0918,5.08609,19.8875
+A,533,2,penetration,0.2-0.4,Joint,97.5503,5.58839,19.9
+A,533,2,penetration,0.2-0.4,CQR,95.8543,4.9174,19.9
+A,533,2,penetration,0.2-0.4,Grouped,95.1005,5.4,19.9
+A,533,2,penetration,0.4-0.6,Joint,95.375,5.58839,20
+A,533,2,penetration,0.4-0.6,CQR,95.3125,5.09003,20
+A,533,2,penetration,0.4-0.6,Grouped,95.625,5.84051,20
+A,533,2,penetration,0.6-0.8,Joint,92.3718,5.58839,19.5
+A,533,2,penetration,0.6-0.8,CQR,92.1795,5.36548,19.5
+A,533,2,penetration,0.6-0.8,Grouped,95.5128,6.44517,19.5
+A,533,2,penetration,0.8-1,Joint,85.5763,5.58839,20.7125
+A,533,2,penetration,0.8-1,CQR,89.1973,5.64024,20.7125
+A,533,2,penetration,0.8-1,Grouped,93.4218,6.89829,20.7125
+A,533,2,base load,0.3-0.44,Joint,93.817,5.58839,19.8125
+A,533,2,base load,0.3-0.44,CQR,92.9968,5.07971,19.8125
+A,533,2,base load,0.3-0.44,Grouped,94.9527,5.87594,19.8125
+A,533,2,base load,0.44-0.58,Joint,92.8747,5.58839,20.35
+A,533,2,base load,0.44-0.58,CQR,94.1032,5.15702,20.35
+A,533,2,base load,0.44-0.58,Grouped,94.7789,5.98268,20.35
+A,533,2,base load,0.58-0.72,Joint,93.9812,5.58839,19.9375
+A,533,2,base load,0.58-0.72,CQR,93.4796,5.18607,19.9375
+A,533,2,base load,0.58-0.72,Grouped,94.1693,5.97781,19.9375
+A,533,2,base load,0.72-0.86,Joint,94.7826,5.58839,20.125
+A,533,2,base load,0.72-0.86,CQR,94.7826,5.19708,20.125
+A,533,2,base load,0.72-0.86,Grouped,94.9689,5.96077,20.125
+A,533,2,base load,0.86-1,Joint,93.8685,5.58839,19.775
+A,533,2,base load,0.86-1,CQR,93.8053,5.18953,19.775
+A,533,2,base load,0.86-1,Grouped,94.8167,5.90006,19.775
+A,533,2,ev power,0-0.01,Joint,98.7875,5.58839,45.3625
+A,533,2,ev power,0-0.01,CQR,96.9689,4.75889,45.3625
+A,533,2,ev power,0-0.01,Grouped,93.9377,5.04291,45.3625
+A,533,2,ev power,0.01-0.03,Joint,98.222,5.58839,23.2
+A,533,2,ev power,0.01-0.03,CQR,95.6358,4.94028,23.2
+A,533,2,ev power,0.01-0.03,Grouped,93.9116,5.13899,23.2
+A,533,2,ev power,0.03-0.06,Joint,95.4827,5.58839,14.1125
+A,533,2,ev power,0.03-0.06,CQR,94.1541,5.25097,14.1125
+A,533,2,ev power,0.03-0.06,Grouped,96.1027,5.65,14.1125
+A,533,2,ev power,0.06-0.12,Joint,85,5.58839,10.75
+A,533,2,ev power,0.06-0.12,CQR,85.9302,5.86059,10.75
+A,533,2,ev power,0.06-0.12,Grouped,96.0465,7.18827,10.75
+A,533,2,ev power,0.12-1,Joint,55.5133,5.58839,6.575
+A,533,2,ev power,0.12-1,CQR,78.1369,7.39214,6.575
+A,533,2,ev power,0.12-1,Grouped,98.0989,13.5344,6.575
+A,533,2,overall,all,Joint,93.8625,5.58839,100
+A,533,2,false alarm,all,Joint,1.375,NaN,100
+A,533,2,missed,all,Joint,0.025,NaN,100
+A,533,2,overall,all,CQR,93.8375,5.16199,100
+A,533,2,false alarm,all,CQR,1.7875,NaN,100
+A,533,2,missed,all,CQR,0,NaN,100
+A,533,2,overall,all,Grouped,94.7375,5.93981,100
+A,533,2,false alarm,all,Grouped,2.8125,NaN,100
+A,533,2,missed,all,Grouped,0,NaN,100
+A,533,2,buses,1,Per bus,95.2375,NaN,100
+A,533,2,buses,2,Per bus,93.525,NaN,100
+A,533,2,buses,5,Per bus,90.425,NaN,100
+A,533,2,buses,10,Per bus,77.1375,NaN,100
+A,533,2,buses,20,Per bus,61.4,NaN,100
+A,533,2,buses,32,Per bus,43.275,NaN,100
+A,533,2,buses,50,Per bus,26.85,NaN,100
+A,533,2,buses,68,Per bus,15.05,NaN,100
+A,533,2,buses,100,Per bus,7.125,NaN,100
+A,533,2,buses,140,Per bus,3.025,NaN,100
+A,533,2,buses,200,Per bus,0.825,NaN,100
+A,533,2,buses,300,Per bus,0.1375,NaN,100
+A,533,2,buses,532,Per bus,0,NaN,100
+A,533,2,correlation,mean,errors,0.260762,7.77991,35.6325
+A,533,3,level,80,Joint,80.3375,4.69938,100
+A,533,3,level,80,Per bus,0,1.61655,100
+A,533,3,level,80,Bonferroni,100,Inf,100
+A,533,3,level,90,Joint,89.7875,5.12224,100
+A,533,3,level,90,Per bus,0,2.17533,100
+A,533,3,level,90,Bonferroni,100,Inf,100
+A,533,3,level,95,Joint,94.5875,5.65889,100
+A,533,3,level,95,Per bus,0,2.77373,100
+A,533,3,level,95,Bonferroni,100,Inf,100
+A,533,3,level,98,Joint,97.875,7.07263,100
+A,533,3,level,98,Per bus,1.9875,3.74681,100
+A,533,3,level,98,Bonferroni,100,Inf,100
+A,533,3,level,99,Joint,98.7,8.17043,100
+A,533,3,level,99,Per bus,15.9375,4.67031,100
+A,533,3,level,99,Bonferroni,100,Inf,100
+A,533,3,penetration,0-0.2,Joint,99.188,5.65889,20.0125
+A,533,3,penetration,0-0.2,CQR,98.4385,4.9612,20.0125
+A,533,3,penetration,0-0.2,Grouped,94.8782,5.04432,20.0125
+A,533,3,penetration,0.2-0.4,Joint,97.8869,5.65889,20.1125
+A,533,3,penetration,0.2-0.4,CQR,97.0168,5.05902,20.1125
+A,533,3,penetration,0.2-0.4,Grouped,95.3387,5.27546,20.1125
+A,533,3,penetration,0.4-0.6,Joint,95.6604,5.65889,19.875
+A,533,3,penetration,0.4-0.6,CQR,95.4088,5.23031,19.875
+A,533,3,penetration,0.4-0.6,Grouped,94.6541,5.6487,19.875
+A,533,3,penetration,0.6-0.8,Joint,92.1865,5.65889,19.8375
+A,533,3,penetration,0.6-0.8,CQR,93.1317,5.44164,19.8375
+A,533,3,penetration,0.6-0.8,Grouped,95.5261,6.0537,19.8375
+A,533,3,penetration,0.8-1,Joint,88.0347,5.65889,20.1625
+A,533,3,penetration,0.8-1,CQR,91.5065,5.63098,20.1625
+A,533,3,penetration,0.8-1,Grouped,93.3044,6.32453,20.1625
+A,533,3,base load,0.3-0.44,Joint,95.082,5.65889,19.825
+A,533,3,base load,0.3-0.44,CQR,95.8386,5.18451,19.825
+A,533,3,base load,0.3-0.44,Grouped,94.9559,5.61962,19.825
+A,533,3,base load,0.44-0.58,Joint,95.71,5.65889,20.6875
+A,533,3,base load,0.44-0.58,CQR,95.6495,5.21059,20.6875
+A,533,3,base load,0.44-0.58,Grouped,95.6495,5.65909,20.6875
+A,533,3,base load,0.58-0.72,Joint,94.3481,5.65889,19.4625
+A,533,3,base load,0.58-0.72,CQR,94.8619,5.24411,19.4625
+A,533,3,base load,0.58-0.72,Grouped,94.027,5.65687,19.4625
+A,533,3,base load,0.72-0.86,Joint,94.3105,5.65889,20.2125
+A,533,3,base load,0.72-0.86,CQR,94.6815,5.31636,20.2125
+A,533,3,base load,0.72-0.86,Grouped,94.9289,5.73065,20.2125
+A,533,3,base load,0.86-1,Joint,93.4385,5.65889,19.8125
+A,533,3,base load,0.86-1,CQR,94.4479,5.36903,19.8125
+A,533,3,base load,0.86-1,Grouped,94.0694,5.67924,19.8125
+A,533,3,ev power,0-0.01,Joint,99.3817,5.65889,44.475
+A,533,3,ev power,0-0.01,CQR,98.398,4.92973,44.475
+A,533,3,ev power,0-0.01,Grouped,94.5475,4.9793,44.475
+A,533,3,ev power,0.01-0.03,Joint,98.9051,5.65889,23.975
+A,533,3,ev power,0.01-0.03,CQR,97.2888,5.09255,23.975
+A,533,3,ev power,0.01-0.03,Grouped,95.7769,5.18442,23.975
+A,533,3,ev power,0.03-0.06,Joint,96.1173,5.65889,14.4875
+A,533,3,ev power,0.03-0.06,CQR,95.4271,5.38141,14.4875
+A,533,3,ev power,0.03-0.06,Grouped,94.5643,5.48702,14.4875
+A,533,3,ev power,0.06-0.12,Joint,85.6647,5.65889,10.8125
+A,533,3,ev power,0.06-0.12,CQR,88.4393,5.84736,10.8125
+A,533,3,ev power,0.06-0.12,Grouped,94.6821,6.7242,10.8125
+A,533,3,ev power,0.12-1,Joint,55.8,5.65889,6.25
+A,533,3,ev power,0.12-1,CQR,74,7.03039,6.25
+A,533,3,ev power,0.12-1,Grouped,92.6,11.0367,6.25
+A,533,3,overall,all,Joint,94.5875,5.65889,100
+A,533,3,false alarm,all,Joint,0.7875,NaN,100
+A,533,3,missed,all,Joint,0.0625,NaN,100
+A,533,3,overall,all,CQR,95.1,5.26471,100
+A,533,3,false alarm,all,CQR,1.175,NaN,100
+A,533,3,missed,all,CQR,0.025,NaN,100
+A,533,3,overall,all,Grouped,94.7375,5.66929,100
+A,533,3,false alarm,all,Grouped,1.925,NaN,100
+A,533,3,missed,all,Grouped,0,NaN,100
+A,533,3,buses,1,Per bus,94.6875,NaN,100
+A,533,3,buses,2,Per bus,89.8375,NaN,100
+A,533,3,buses,5,Per bus,85.425,NaN,100
+A,533,3,buses,10,Per bus,75.3375,NaN,100
+A,533,3,buses,20,Per bus,55.5375,NaN,100
+A,533,3,buses,32,Per bus,44.6625,NaN,100
+A,533,3,buses,50,Per bus,26.0375,NaN,100
+A,533,3,buses,68,Per bus,18.025,NaN,100
+A,533,3,buses,100,Per bus,8.7375,NaN,100
+A,533,3,buses,140,Per bus,3.5125,NaN,100
+A,533,3,buses,200,Per bus,0.8875,NaN,100
+A,533,3,buses,300,Per bus,0.1375,NaN,100
+A,533,3,buses,532,Per bus,0,NaN,100
+A,533,3,correlation,mean,errors,0.268499,7.36357,36.659
+A,533,4,level,80,Joint,79.65,4.75524,100
+A,533,4,level,80,Per bus,0,1.60049,100
+A,533,4,level,80,Bonferroni,100,Inf,100
+A,533,4,level,90,Joint,90.425,5.21327,100
+A,533,4,level,90,Per bus,0,2.14547,100
+A,533,4,level,90,Bonferroni,100,Inf,100
+A,533,4,level,95,Joint,94.9625,5.77374,100
+A,533,4,level,95,Per bus,0,2.74641,100
+A,533,4,level,95,Bonferroni,100,Inf,100
+A,533,4,level,98,Joint,98.3,7.43038,100
+A,533,4,level,98,Per bus,2.325,3.8371,100
+A,533,4,level,98,Bonferroni,100,Inf,100
+A,533,4,level,99,Joint,99.0875,8.88321,100
+A,533,4,level,99,Per bus,18.9125,4.97457,100
+A,533,4,level,99,Bonferroni,100,Inf,100
+A,533,4,penetration,0-0.2,Joint,99.0677,5.77374,20.1125
+A,533,4,penetration,0-0.2,CQR,98.3841,5.02028,20.1125
+A,533,4,penetration,0-0.2,Grouped,94.6551,5.13768,20.1125
+A,533,4,penetration,0.2-0.4,Joint,98.7179,5.77374,19.5
+A,533,4,penetration,0.2-0.4,CQR,97.6923,5.15381,19.5
+A,533,4,penetration,0.2-0.4,Grouped,95.641,5.43637,19.5
+A,533,4,penetration,0.4-0.6,Joint,95.7029,5.77374,20.3625
+A,533,4,penetration,0.4-0.6,CQR,96.0712,5.3707,20.3625
+A,533,4,penetration,0.4-0.6,Grouped,96.1326,6.00881,20.3625
+A,533,4,penetration,0.6-0.8,Joint,92.2642,5.77374,19.875
+A,533,4,penetration,0.6-0.8,CQR,94.3396,5.6252,19.875
+A,533,4,penetration,0.6-0.8,Grouped,95.9748,6.63317,19.875
+A,533,4,penetration,0.8-1,Joint,89.1439,5.77374,20.15
+A,533,4,penetration,0.8-1,CQR,91.9975,5.86892,20.15
+A,533,4,penetration,0.8-1,Grouped,94.9752,7.16224,20.15
+A,533,4,base load,0.3-0.44,Joint,94.6484,5.77374,20.0875
+A,533,4,base load,0.3-0.44,CQR,96.0174,5.38242,20.0875
+A,533,4,base load,0.3-0.44,Grouped,95.7685,6.14033,20.0875
+A,533,4,base load,0.44-0.58,Joint,95.122,5.77374,19.9875
+A,533,4,base load,0.44-0.58,CQR,95.4346,5.39525,19.9875
+A,533,4,base load,0.44-0.58,Grouped,96.1226,6.08198,19.9875
+A,533,4,base load,0.58-0.72,Joint,96.2335,5.77374,19.9125
+A,533,4,base load,0.58-0.72,CQR,96.7985,5.37509,19.9125
+A,533,4,base load,0.58-0.72,Grouped,96.4218,6.01314,19.9125
+A,533,4,base load,0.72-0.86,Joint,95,5.77374,20
+A,533,4,base load,0.72-0.86,CQR,95.5625,5.4195,20
+A,533,4,base load,0.72-0.86,Grouped,95.125,6.03943,20
+A,533,4,base load,0.86-1,Joint,93.8164,5.77374,20.0125
+A,533,4,base load,0.86-1,CQR,94.6284,5.47215,20.0125
+A,533,4,base load,0.86-1,Grouped,93.9413,6.11696,20.0125
+A,533,4,ev power,0-0.01,Joint,99.1341,5.77374,44.75
+A,533,4,ev power,0-0.01,CQR,98.324,4.98456,44.75
+A,533,4,ev power,0-0.01,Grouped,94.8324,5.08121,44.75
+A,533,4,ev power,0.01-0.03,Joint,99.2093,5.77374,23.7125
+A,533,4,ev power,0.01-0.03,CQR,97.9441,5.18412,23.7125
+A,533,4,ev power,0.01-0.03,Grouped,95.8355,5.22398,23.7125
+A,533,4,ev power,0.03-0.06,Joint,96.7309,5.77374,14.9125
+A,533,4,ev power,0.03-0.06,CQR,96.3956,5.55506,14.9125
+A,533,4,ev power,0.03-0.06,Grouped,95.6412,5.5947,14.9125
+A,533,4,ev power,0.06-0.12,Joint,85.6808,5.77374,10.65
+A,533,4,ev power,0.06-0.12,CQR,88.3803,6.18591,10.65
+A,533,4,ev power,0.06-0.12,Grouped,95.1878,7.06665,10.65
+A,533,4,ev power,0.12-1,Joint,58.9958,5.77374,5.975
+A,533,4,ev power,0.12-1,CQR,78.2427,7.72934,5.975
+A,533,4,ev power,0.12-1,Grouped,98.954,16.3849,5.975
+A,533,4,overall,all,Joint,94.9625,5.77374,100
+A,533,4,false alarm,all,Joint,0.925,NaN,100
+A,533,4,missed,all,Joint,0.05,NaN,100
+A,533,4,overall,all,CQR,95.6875,5.4089,100
+A,533,4,false alarm,all,CQR,1.475,NaN,100
+A,533,4,missed,all,CQR,0,NaN,100
+A,533,4,overall,all,Grouped,95.475,6.07848,100
+A,533,4,false alarm,all,Grouped,2.75,NaN,100
+A,533,4,missed,all,Grouped,0,NaN,100
+A,533,4,buses,1,Per bus,94.9125,NaN,100
+A,533,4,buses,2,Per bus,92.5875,NaN,100
+A,533,4,buses,5,Per bus,85.925,NaN,100
+A,533,4,buses,10,Per bus,78.1625,NaN,100
+A,533,4,buses,20,Per bus,59.475,NaN,100
+A,533,4,buses,32,Per bus,43.275,NaN,100
+A,533,4,buses,50,Per bus,30.75,NaN,100
+A,533,4,buses,68,Per bus,21.0125,NaN,100
+A,533,4,buses,100,Per bus,11.125,NaN,100
+A,533,4,buses,140,Per bus,4.3375,NaN,100
+A,533,4,buses,200,Per bus,1.025,NaN,100
+A,533,4,buses,300,Per bus,0.0625,NaN,100
+A,533,4,buses,532,Per bus,0,NaN,100
+A,533,4,correlation,mean,errors,0.251651,8.30359,34.4673
+A,533,5,level,80,Joint,82.4,5.04184,100
+A,533,5,level,80,Per bus,0,1.59677,100
+A,533,5,level,80,Bonferroni,100,Inf,100
+A,533,5,level,90,Joint,90.5,5.41823,100
+A,533,5,level,90,Per bus,0,2.15278,100
+A,533,5,level,90,Bonferroni,100,Inf,100
+A,533,5,level,95,Joint,95.95,5.97084,100
+A,533,5,level,95,Per bus,0,2.78984,100
+A,533,5,level,95,Bonferroni,100,Inf,100
+A,533,5,level,98,Joint,98.5375,7.26043,100
+A,533,5,level,98,Per bus,1.7125,3.93589,100
+A,533,5,level,98,Bonferroni,100,Inf,100
+A,533,5,level,99,Joint,99.2,8.35382,100
+A,533,5,level,99,Per bus,16.5,4.85366,100
+A,533,5,level,99,Bonferroni,100,Inf,100
+A,533,5,penetration,0-0.2,Joint,99.2025,5.97084,20.375
+A,533,5,penetration,0-0.2,CQR,96.6258,4.94577,20.375
+A,533,5,penetration,0-0.2,Grouped,95.3374,5.42965,20.375
+A,533,5,penetration,0.2-0.4,Joint,98.3466,5.97084,20.4125
+A,533,5,penetration,0.2-0.4,CQR,96.1421,5.08208,20.4125
+A,533,5,penetration,0.2-0.4,Grouped,95.1623,5.57574,20.4125
+A,533,5,penetration,0.4-0.6,Joint,96.5474,5.97084,19.9125
+A,533,5,penetration,0.4-0.6,CQR,95.6685,5.33623,19.9125
+A,533,5,penetration,0.4-0.6,Grouped,95.8569,5.89292,19.9125
+A,533,5,penetration,0.6-0.8,Joint,95.0382,5.97084,19.65
+A,533,5,penetration,0.6-0.8,CQR,94.4656,5.53761,19.65
+A,533,5,penetration,0.6-0.8,Grouped,95.3562,6.05339,19.65
+A,533,5,penetration,0.8-1,Joint,90.3944,5.97084,19.65
+A,533,5,penetration,0.8-1,CQR,91.7939,5.93612,19.65
+A,533,5,penetration,0.8-1,Grouped,92.6845,6.37203,19.65
+A,533,5,base load,0.3-0.44,Joint,95.7541,5.97084,19.725
+A,533,5,base load,0.3-0.44,CQR,94.1698,5.30327,19.725
+A,533,5,base load,0.3-0.44,Grouped,95.1838,5.88114,19.725
+A,533,5,base load,0.44-0.58,Joint,96.7864,5.97084,19.8375
+A,533,5,base load,0.44-0.58,CQR,95.1481,5.3033,19.8375
+A,533,5,base load,0.44-0.58,Grouped,95.5892,5.88111,19.8375
+A,533,5,base load,0.58-0.72,Joint,96.5623,5.97084,20.3625
+A,533,5,base load,0.58-0.72,CQR,95.089,5.35405,20.3625
+A,533,5,base load,0.58-0.72,Grouped,95.089,5.8468,20.3625
+A,533,5,base load,0.72-0.86,Joint,95.7126,5.97084,20.7
+A,533,5,base load,0.72-0.86,CQR,95.8333,5.37546,20.7
+A,533,5,base load,0.72-0.86,Grouped,94.3237,5.82035,20.7
+A,533,5,base load,0.86-1,Joint,94.9032,5.97084,19.375
+A,533,5,base load,0.86-1,CQR,94.5161,5.47714,19.375
+A,533,5,base load,0.86-1,Grouped,94.2581,5.87033,19.375
+A,533,5,ev power,0-0.01,Joint,99.1401,5.97084,45.0625
+A,533,5,ev power,0-0.01,CQR,97.3648,4.92086,45.0625
+A,533,5,ev power,0-0.01,Grouped,95.2011,5.4197,45.0625
+A,533,5,ev power,0.01-0.03,Joint,98.6323,5.97084,23.7625
+A,533,5,ev power,0.01-0.03,CQR,96.5807,5.10817,23.7625
+A,533,5,ev power,0.01-0.03,Grouped,93.3719,5.34616,23.7625
+A,533,5,ev power,0.03-0.06,Joint,98.1802,5.97084,14.425
+A,533,5,ev power,0.03-0.06,CQR,95.0607,5.49767,14.425
+A,533,5,ev power,0.03-0.06,Grouped,96.5338,5.692,14.425
+A,533,5,ev power,0.06-0.12,Joint,90.5993,5.97084,10.6375
+A,533,5,ev power,0.06-0.12,CQR,88.7192,6.13891,10.6375
+A,533,5,ev power,0.06-0.12,Grouped,95.6522,6.83615,10.6375
+A,533,5,ev power,0.12-1,Joint,66.0532,5.97084,6.1125
+A,533,5,ev power,0.12-1,CQR,81.5951,7.93272,6.1125
+A,533,5,ev power,0.12-1,Grouped,93.2515,9.79249,6.1125
+A,533,5,overall,all,Joint,95.95,5.97084,100
+A,533,5,false alarm,all,Joint,0.95,NaN,100
+A,533,5,missed,all,Joint,0.025,NaN,100
+A,533,5,overall,all,CQR,94.9625,5.36225,100
+A,533,5,false alarm,all,CQR,1.6375,NaN,100
+A,533,5,missed,all,CQR,0,NaN,100
+A,533,5,overall,all,Grouped,94.8875,5.85946,100
+A,533,5,false alarm,all,Grouped,1.625,NaN,100
+A,533,5,missed,all,Grouped,0,NaN,100
+A,533,5,buses,1,Per bus,95.1,NaN,100
+A,533,5,buses,2,Per bus,91.125,NaN,100
+A,533,5,buses,5,Per bus,81.1125,NaN,100
+A,533,5,buses,10,Per bus,73.55,NaN,100
+A,533,5,buses,20,Per bus,55.425,NaN,100
+A,533,5,buses,32,Per bus,44.825,NaN,100
+A,533,5,buses,50,Per bus,29.65,NaN,100
+A,533,5,buses,68,Per bus,18.8125,NaN,100
+A,533,5,buses,100,Per bus,9.7,NaN,100
+A,533,5,buses,140,Per bus,4.55,NaN,100
+A,533,5,buses,200,Per bus,0.9,NaN,100
+A,533,5,buses,300,Per bus,0.1125,NaN,100
+A,533,5,buses,532,Per bus,0,NaN,100
+A,533,5,correlation,mean,errors,0.248611,8.41849,34.2459
+B,0,0,daily level,80,Ridge,77.8077,4.45931,0
+B,0,0,adaptive level,80,Ridge,80.12,4.49918,0.230355
+B,0,0,daily level,90,Ridge,87.4,4.82458,0
+B,0,0,adaptive level,90,Ridge,90.0426,4.86357,0.573713
+B,0,0,daily level,95,Ridge,92.5417,5.19956,0
+B,0,0,adaptive level,95,Ridge,95.0235,5.24274,1.27782
+B,0,0,daily level,98,Ridge,96.1883,5.73165,0
+B,0,0,adaptive level,98,Ridge,98.0224,5.82678,4.0073
+B,0,0,daily level,99,Ridge,97.5269,6.23604,0
+B,0,0,adaptive level,99,Ridge,99.009,6.74974,10.5398
+B,0,0,step,0,Ridge,92.5417,5.19956,0
+B,0,0,step,0.001,Ridge,94.9844,5.51107,0.347705
+B,0,0,step,0.002,Ridge,95.0495,5.38658,0.586752
+B,0,0,step,0.005,Ridge,95.0235,5.24274,1.27782
+B,0,0,step,0.01,Ridge,95.0061,5.12172,2.50348
+B,0,0,step,0.02,Ridge,94.9974,4.99461,4.39847
+B,0,0,step,0.05,Ridge,94.993,4.84419,8.28842
+B,0,0,hour adaptive,0,Ridge,98.125,5.21442,0
+B,0,0,hour daily,0,Ridge,97.1875,5.19975,0
+B,0,0,hour adaptive,1,Ridge,98.4375,5.20778,0
+B,0,0,hour daily,1,Ridge,96.3542,5.19975,0
+B,0,0,hour adaptive,2,Ridge,98.125,5.19649,0.520833
+B,0,0,hour daily,2,Ridge,96.4583,5.19975,0
+B,0,0,hour adaptive,3,Ridge,97.8125,5.18827,0.208333
+B,0,0,hour daily,3,Ridge,96.4583,5.19975,0
+B,0,0,hour adaptive,4,Ridge,98.5417,5.17976,1.14583
+B,0,0,hour daily,4,Ridge,97.2917,5.19975,0
+B,0,0,hour adaptive,5,Ridge,93.6458,5.17751,1.45833
+B,0,0,hour daily,5,Ridge,91.7708,5.19975,0
+B,0,0,hour adaptive,6,Ridge,90.4167,5.22335,2.08333
+B,0,0,hour daily,6,Ridge,88.125,5.19975,0
+B,0,0,hour adaptive,7,Ridge,91.0417,5.2291,2.1875
+B,0,0,hour daily,7,Ridge,87.5,5.19975,0
+B,0,0,hour adaptive,8,Ridge,90.6152,5.26752,3.02398
+B,0,0,hour daily,8,Ridge,84.9844,5.19945,0
+B,0,0,hour adaptive,9,Ridge,90.6054,5.25725,2.40084
+B,0,0,hour daily,9,Ridge,85.1775,5.19915,0
+B,0,0,hour adaptive,10,Ridge,92.5887,5.24079,2.19207
+B,0,0,hour daily,10,Ridge,90.6054,5.19915,0
+B,0,0,hour adaptive,11,Ridge,96.4435,5.25563,1.98745
+B,0,0,hour daily,11,Ridge,93.8285,5.19855,0
+B,0,0,hour adaptive,12,Ridge,94.5607,5.2328,1.77824
+B,0,0,hour daily,12,Ridge,91.9456,5.19855,0
+B,0,0,hour adaptive,13,Ridge,94.7699,5.22309,2.30126
+B,0,0,hour daily,13,Ridge,89.8536,5.19855,0
+B,0,0,hour adaptive,14,Ridge,93.6192,5.22624,1.67364
+B,0,0,hour daily,14,Ridge,89.1213,5.19855,0
+B,0,0,hour adaptive,15,Ridge,91.9916,5.24394,1.79136
+B,0,0,hour daily,15,Ridge,86.4067,5.20162,0
+B,0,0,hour adaptive,16,Ridge,90.5208,5.32166,2.08333
+B,0,0,hour daily,16,Ridge,89.1667,5.19975,0
+B,0,0,hour adaptive,17,Ridge,93.2292,5.31822,1.66667
+B,0,0,hour daily,17,Ridge,91.3542,5.19975,0
+B,0,0,hour adaptive,18,Ridge,95.9375,5.32038,0.833333
+B,0,0,hour daily,18,Ridge,94.2708,5.19975,0
+B,0,0,hour adaptive,19,Ridge,97.5,5.30471,0.520833
+B,0,0,hour daily,19,Ridge,95.7292,5.19975,0
+B,0,0,hour adaptive,20,Ridge,97.8125,5.27917,0.416667
+B,0,0,hour daily,20,Ridge,97.0833,5.19975,0
+B,0,0,hour adaptive,21,Ridge,97.2917,5.25799,0.416667
+B,0,0,hour daily,21,Ridge,96.875,5.19975,0
+B,0,0,hour adaptive,22,Ridge,98.75,5.23629,0
+B,0,0,hour daily,22,Ridge,97.1875,5.19975,0
+B,0,0,hour adaptive,23,Ridge,98.125,5.22503,0
+B,0,0,hour daily,23,Ridge,96.1458,5.19975,0
+B,0,1,daily level,80,Network,77.0037,5.95294,0
+B,0,1,adaptive level,80,Network,80.02,6.31833,0.152121
+B,0,1,daily level,90,Network,87.1088,7.17843,0
+B,0,1,adaptive level,90,Network,90.0078,7.28596,0.625869
+B,0,1,daily level,95,Network,92.6591,8.42483,0
+B,0,1,adaptive level,95,Network,95.0061,8.466,1.5864
+B,0,1,daily level,98,Network,96.2317,9.78487,0
+B,0,1,adaptive level,98,Network,98.005,9.73636,3.32493
+B,0,1,daily level,99,Network,97.7443,10.8668,0
+B,0,1,adaptive level,99,Network,98.996,11.5448,9.34023
+B,0,1,step,0,Network,92.6591,8.42483,0
+B,0,1,step,0.001,Network,94.98,9.34703,0.486787
+B,0,1,step,0.002,Network,95.0061,9.00336,0.925765
+B,0,1,step,0.005,Network,95.0061,8.466,1.5864
+B,0,1,step,0.01,Network,94.9887,7.73573,2.12535
+B,0,1,step,0.02,Network,94.9887,7.31394,3.80737
+B,0,1,step,0.05,Network,94.993,6.89246,8.55789
+B,0,1,hour adaptive,0,Network,98.4375,8.35251,0.3125
+B,0,1,hour daily,0,Network,97.6042,8.42315,0
+B,0,1,hour adaptive,1,Network,96.9792,8.31861,0.520833
+B,0,1,hour daily,1,Network,96.4583,8.42315,0
+B,0,1,hour adaptive,2,Network,97.6042,8.29676,0.520833
+B,0,1,hour daily,2,Network,95.1042,8.42315,0
+B,0,1,hour adaptive,3,Network,96.9792,8.31171,0.520833
+B,0,1,hour daily,3,Network,95.2083,8.42315,0
+B,0,1,hour adaptive,4,Network,96.5625,8.30646,0.625
+B,0,1,hour daily,4,Network,94.375,8.42315,0
+B,0,1,hour adaptive,5,Network,90,8.31814,1.66667
+B,0,1,hour daily,5,Network,87.6042,8.42315,0
+B,0,1,hour adaptive,6,Network,93.6458,8.3648,2.08333
+B,0,1,hour daily,6,Network,90.2083,8.42315,0
+B,0,1,hour adaptive,7,Network,92.8125,8.5417,2.39583
+B,0,1,hour daily,7,Network,87.9167,8.42315,0
+B,0,1,hour adaptive,8,Network,92.4922,8.52511,1.87696
+B,0,1,hour daily,8,Network,90.5109,8.42425,0
+B,0,1,hour adaptive,9,Network,91.4405,8.35934,2.19207
+B,0,1,hour daily,9,Network,88.8309,8.42535,0
+B,0,1,hour adaptive,10,Network,91.4405,8.37163,2.71399
+B,0,1,hour daily,10,Network,88.9353,8.42535,0
+B,0,1,hour adaptive,11,Network,91.1088,8.41683,2.82427
+B,0,1,hour daily,11,Network,88.0753,8.42757,0
+B,0,1,hour adaptive,12,Network,89.6444,8.65419,1.67364
+B,0,1,hour daily,12,Network,87.0293,8.42757,0
+B,0,1,hour adaptive,13,Network,92.5732,8.59494,1.98745
+B,0,1,hour daily,13,Network,87.2385,8.42757,0
+B,0,1,hour adaptive,14,Network,94.5607,8.39427,2.61506
+B,0,1,hour daily,14,Network,89.0167,8.42757,0
+B,0,1,hour adaptive,15,Network,96.4173,8.38503,2.95047
+B,0,1,hour daily,15,Network,90.8325,8.44053,0
+B,0,1,hour adaptive,16,Network,95.4167,8.4143,3.125
+B,0,1,hour daily,16,Network,93.75,8.42315,0
+B,0,1,hour adaptive,17,Network,96.875,8.53603,2.60417
+B,0,1,hour daily,17,Network,94.8958,8.42315,0
+B,0,1,hour adaptive,18,Network,96.4583,8.88426,1.66667
+B,0,1,hour daily,18,Network,95.625,8.42315,0
+B,0,1,hour adaptive,19,Network,97.3958,8.92628,0.9375
+B,0,1,hour daily,19,Network,96.6667,8.42315,0
+B,0,1,hour adaptive,20,Network,97.5,8.64441,0.833333
+B,0,1,hour daily,20,Network,96.5625,8.42315,0
+B,0,1,hour adaptive,21,Network,97.6042,8.48442,0.833333
+B,0,1,hour daily,21,Network,96.3542,8.42315,0
+B,0,1,hour adaptive,22,Network,97.8125,8.40498,0.520833
+B,0,1,hour daily,22,Network,97.2917,8.42315,0
+B,0,1,hour adaptive,23,Network,98.3333,8.37931,0.104167
+B,0,1,hour daily,23,Network,97.6042,8.42315,0
+B,0,2,daily level,80,Network,77.7556,5.40293,0
+B,0,2,adaptive level,80,Network,80.1287,5.72829,0.195584
+B,0,2,daily level,90,Network,87.4,6.46416,0
+B,0,2,adaptive level,90,Network,90.073,6.66099,0.565021
+B,0,2,daily level,95,Network,92.3114,7.64834,0
+B,0,2,adaptive level,95,Network,95.0495,7.84316,1.29955
+B,0,2,daily level,98,Network,95.6667,9.17254,0
+B,0,2,adaptive level,98,Network,98.0181,9.20548,2.98157
+B,0,2,daily level,99,Network,97.6182,10.1686,0
+B,0,2,adaptive level,99,Network,99.0003,11.0031,6.61944
+B,0,2,step,0,Network,92.3114,7.64834,0
+B,0,2,step,0.001,Network,94.993,9.03265,0.386822
+B,0,2,step,0.002,Network,95.0322,8.49975,0.682371
+B,0,2,step,0.005,Network,95.0495,7.84316,1.29955
+B,0,2,step,0.01,Network,95.0365,7.0814,2.08188
+B,0,2,step,0.02,Network,95.0148,6.60655,4.38108
+B,0,2,step,0.05,Network,94.993,6.19975,8.85344
+B,0,2,hour adaptive,0,Network,97.9167,7.86333,0.416667
+B,0,2,hour daily,0,Network,96.875,7.64681,0
+B,0,2,hour adaptive,1,Network,99.0625,7.69812,0.416667
+B,0,2,hour daily,1,Network,97.7083,7.64681,0
+B,0,2,hour adaptive,2,Network,96.6667,7.5884,0.3125
+B,0,2,hour daily,2,Network,95.5208,7.64681,0
+B,0,2,hour adaptive,3,Network,95.9375,7.58059,0.729167
+B,0,2,hour daily,3,Network,94.0625,7.64681,0
+B,0,2,hour adaptive,4,Network,95.9375,7.81123,0.9375
+B,0,2,hour daily,4,Network,93.8542,7.64681,0
+B,0,2,hour adaptive,5,Network,91.9792,7.93553,1.77083
+B,0,2,hour daily,5,Network,89.0625,7.64681,0
+B,0,2,hour adaptive,6,Network,93.8542,7.77292,1.875
+B,0,2,hour daily,6,Network,90.4167,7.64681,0
+B,0,2,hour adaptive,7,Network,96.5625,7.8178,2.60417
+B,0,2,hour daily,7,Network,92.0833,7.64681,0
+B,0,2,hour adaptive,8,Network,94.3691,7.71355,2.81543
+B,0,2,hour daily,8,Network,90.7195,7.6479,0
+B,0,2,hour adaptive,9,Network,91.5449,7.83569,2.92276
+B,0,2,hour daily,9,Network,87.5783,7.64899,0
+B,0,2,hour adaptive,10,Network,92.2756,7.95233,3.02714
+B,0,2,hour daily,10,Network,88.1002,7.64899,0
+B,0,2,hour adaptive,11,Network,91.5272,7.79831,3.13808
+B,0,2,hour daily,11,Network,86.4017,7.65119,0
+B,0,2,hour adaptive,12,Network,93.2008,7.90627,2.40586
+B,0,2,hour daily,12,Network,86.5063,7.65119,0
+B,0,2,hour adaptive,13,Network,93.0962,7.86345,2.19665
+B,0,2,hour daily,13,Network,88.4937,7.65119,0
+B,0,2,hour adaptive,14,Network,95.9205,7.66895,1.67364
+B,0,2,hour daily,14,Network,91.6318,7.65119,0
+B,0,2,hour adaptive,15,Network,94.3098,7.83989,1.15911
+B,0,2,hour daily,15,Network,90.8325,7.66073,0
+B,0,2,hour adaptive,16,Network,90.4167,8.04708,1.25
+B,0,2,hour daily,16,Network,90.4167,7.64681,0
+B,0,2,hour adaptive,17,Network,93.4375,7.96859,1.14583
+B,0,2,hour daily,17,Network,91.1458,7.64681,0
+B,0,2,hour adaptive,18,Network,95.8333,8.22834,0.208333
+B,0,2,hour daily,18,Network,94.4792,7.64681,0
+B,0,2,hour adaptive,19,Network,97.1875,8.25847,0
+B,0,2,hour daily,19,Network,94.6875,7.64681,0
+B,0,2,hour adaptive,20,Network,97.2917,7.94852,0
+B,0,2,hour daily,20,Network,95.1042,7.64681,0
+B,0,2,hour adaptive,21,Network,96.9792,7.80175,0
+B,0,2,hour daily,21,Network,96.25,7.64681,0
+B,0,2,hour adaptive,22,Network,98.125,7.67628,0
+B,0,2,hour daily,22,Network,97.1875,7.64681,0
+B,0,2,hour adaptive,23,Network,97.7083,7.65758,0.208333
+B,0,2,hour daily,23,Network,96.25,7.64681,0
+B,0,3,daily level,80,Network,76.1344,6.20106,0
+B,0,3,adaptive level,80,Network,80.0765,6.56249,0.195584
+B,0,3,daily level,90,Network,86.1787,7.37118,0
+B,0,3,adaptive level,90,Network,90.0426,7.57344,0.77799
+B,0,3,daily level,95,Network,92.0071,8.65589,0
+B,0,3,adaptive level,95,Network,95.0191,8.87766,1.89065
+B,0,3,daily level,98,Network,95.758,10.3352,0
+B,0,3,adaptive level,98,Network,98.005,10.4951,3.87691
+B,0,3,daily level,99,Network,97.1619,11.6333,0
+B,0,3,adaptive level,99,Network,98.9917,12.6947,8.50574
+B,0,3,step,0,Network,92.0071,8.65589,0
+B,0,3,step,0.001,Network,94.9887,10.1967,0.508519
+B,0,3,step,0.002,Network,95.0191,9.71591,1.117
+B,0,3,step,0.005,Network,95.0191,8.87766,1.89065
+B,0,3,step,0.01,Network,95.0061,8.04454,2.81641
+B,0,3,step,0.02,Network,95.0017,7.49465,4.2507
+B,0,3,step,0.05,Network,94.993,7.06426,8.46662
+B,0,3,hour adaptive,0,Network,97.1875,8.92323,0
+B,0,3,hour daily,0,Network,95.9375,8.65382,0
+B,0,3,hour adaptive,1,Network,97.1875,8.70623,0.520833
+B,0,3,hour daily,1,Network,96.1458,8.65382,0
+B,0,3,hour adaptive,2,Network,97.1875,8.60514,0.416667
+B,0,3,hour daily,2,Network,95.4167,8.65382,0
+B,0,3,hour adaptive,3,Network,96.1458,8.57702,0.729167
+B,0,3,hour daily,3,Network,93.8542,8.65382,0
+B,0,3,hour adaptive,4,Network,94.0625,8.82054,1.04167
+B,0,3,hour daily,4,Network,93.0208,8.65382,0
+B,0,3,hour adaptive,5,Network,89.5833,8.92348,2.1875
+B,0,3,hour daily,5,Network,85.4167,8.65382,0
+B,0,3,hour adaptive,6,Network,94.0625,8.77446,3.64583
+B,0,3,hour daily,6,Network,88.75,8.65382,0
+B,0,3,hour adaptive,7,Network,93.6458,8.90395,2.60417
+B,0,3,hour daily,7,Network,89.0625,8.65382,0
+B,0,3,hour adaptive,8,Network,94.7862,8.79073,2.39833
+B,0,3,hour daily,8,Network,89.9896,8.65532,0
+B,0,3,hour adaptive,9,Network,93.6326,8.83029,2.6096
+B,0,3,hour daily,9,Network,88.5177,8.65683,0
+B,0,3,hour adaptive,10,Network,92.2756,8.95901,2.71399
+B,0,3,hour daily,10,Network,89.4572,8.65683,0
+B,0,3,hour adaptive,11,Network,92.0502,8.75198,3.45188
+B,0,3,hour daily,11,Network,89.4351,8.65986,0
+B,0,3,hour adaptive,12,Network,91.0042,8.7403,4.1841
+B,0,3,hour daily,12,Network,85.8787,8.65986,0
+B,0,3,hour adaptive,13,Network,92.5732,8.90844,3.55649
+B,0,3,hour daily,13,Network,87.6569,8.65986,0
+B,0,3,hour adaptive,14,Network,94.4561,8.77802,3.55649
+B,0,3,hour daily,14,Network,88.3891,8.65986,0
+B,0,3,hour adaptive,15,Network,95.785,8.75995,3.58272
+B,0,3,hour daily,15,Network,89.6733,8.67213,0
+B,0,3,hour adaptive,16,Network,91.7708,8.88193,3.64583
+B,0,3,hour daily,16,Network,88.9583,8.65382,0
+B,0,3,hour adaptive,17,Network,96.25,9.06289,2.60417
+B,0,3,hour daily,17,Network,93.2292,8.65382,0
+B,0,3,hour adaptive,18,Network,97.2917,9.43127,1.14583
+B,0,3,hour daily,18,Network,94.7917,8.65382,0
+B,0,3,hour adaptive,19,Network,96.7708,9.42733,0.520833
+B,0,3,hour daily,19,Network,95.4167,8.65382,0
+B,0,3,hour adaptive,20,Network,98.0208,9.09264,0.3125
+B,0,3,hour daily,20,Network,96.875,8.65382,0
+B,0,3,hour adaptive,21,Network,98.3333,8.90576,0
+B,0,3,hour daily,21,Network,97.8125,8.65382,0
+B,0,3,hour adaptive,22,Network,98.125,8.774,0
+B,0,3,hour daily,22,Network,97.1875,8.65382,0
+B,0,3,hour adaptive,23,Network,98.2292,8.72261,0
+B,0,3,hour daily,23,Network,97.1875,8.65382,0
+B,0,4,daily level,80,Network,77.2036,5.33469,0
+B,0,4,adaptive level,80,Network,80.0374,5.67963,0.321627
+B,0,4,daily level,90,Network,86.948,6.42932,0
+B,0,4,adaptive level,90,Network,90.0122,6.54515,0.77799
+B,0,4,daily level,95,Network,92.0984,7.60748,0
+B,0,4,adaptive level,95,Network,94.9974,7.65897,1.95584
+B,0,4,daily level,98,Network,95.7058,8.91294,0
+B,0,4,adaptive level,98,Network,97.992,8.99842,4.25939
+B,0,4,daily level,99,Network,97.088,10.0131,0
+B,0,4,adaptive level,99,Network,98.9917,10.5144,8.97079
+B,0,4,step,0,Network,92.0984,7.60748,0
+B,0,4,step,0.001,Network,94.9713,8.6428,0.573713
+B,0,4,step,0.002,Network,95.0148,8.25099,1.01269
+B,0,4,step,0.005,Network,94.9974,7.65897,1.95584
+B,0,4,step,0.01,Network,94.9844,6.95489,2.69037
+B,0,4,step,0.02,Network,94.9887,6.48965,4.98957
+B,0,4,step,0.05,Network,94.993,6.08952,8.37969
+B,0,4,hour adaptive,0,Network,96.4583,7.74262,0.416667
+B,0,4,hour daily,0,Network,94.4792,7.60499,0
+B,0,4,hour adaptive,1,Network,95.3125,7.61519,0.9375
+B,0,4,hour daily,1,Network,92.5,7.60499,0
+B,0,4,hour adaptive,2,Network,96.3542,7.6931,0.729167
+B,0,4,hour daily,2,Network,93.4375,7.60499,0
+B,0,4,hour adaptive,3,Network,96.25,7.62955,0.833333
+B,0,4,hour daily,3,Network,92.6042,7.60499,0
+B,0,4,hour adaptive,4,Network,96.9792,7.70121,1.45833
+B,0,4,hour daily,4,Network,93.4375,7.60499,0
+B,0,4,hour adaptive,5,Network,90.5208,7.74086,2.5
+B,0,4,hour daily,5,Network,86.875,7.60499,0
+B,0,4,hour adaptive,6,Network,93.4375,7.56036,2.91667
+B,0,4,hour daily,6,Network,89.0625,7.60499,0
+B,0,4,hour adaptive,7,Network,93.6458,7.61276,2.8125
+B,0,4,hour daily,7,Network,88.5417,7.60499,0
+B,0,4,hour adaptive,8,Network,89.8853,7.54723,3.12826
+B,0,4,hour daily,8,Network,87.9041,7.6071,0
+B,0,4,hour adaptive,9,Network,90.9186,7.68245,4.27975
+B,0,4,hour daily,9,Network,86.952,7.6092,0
+B,0,4,hour adaptive,10,Network,91.4405,7.88093,3.65344
+B,0,4,hour daily,10,Network,87.9958,7.6092,0
+B,0,4,hour adaptive,11,Network,92.4686,7.65553,3.24268
+B,0,4,hour daily,11,Network,89.0167,7.61343,0
+B,0,4,hour adaptive,12,Network,92.7824,7.55794,2.82427
+B,0,4,hour daily,12,Network,88.9121,7.61343,0
+B,0,4,hour adaptive,13,Network,95.2929,7.55278,2.19665
+B,0,4,hour daily,13,Network,91.0042,7.61343,0
+B,0,4,hour adaptive,14,Network,95.9205,7.52296,1.98745
+B,0,4,hour daily,14,Network,92.5732,7.61343,0
+B,0,4,hour adaptive,15,Network,98.314,7.4587,2.10748
+B,0,4,hour daily,15,Network,94.3098,7.62056,0
+B,0,4,hour adaptive,16,Network,96.4583,7.65429,2.29167
+B,0,4,hour daily,16,Network,95.7292,7.60499,0
+B,0,4,hour adaptive,17,Network,96.875,7.64821,1.66667
+B,0,4,hour daily,17,Network,95.3125,7.60499,0
+B,0,4,hour adaptive,18,Network,95.625,7.93546,1.35417
+B,0,4,hour daily,18,Network,94.7917,7.60499,0
+B,0,4,hour adaptive,19,Network,96.7708,7.99146,1.5625
+B,0,4,hour daily,19,Network,95.4167,7.60499,0
+B,0,4,hour adaptive,20,Network,96.0417,7.72764,1.66667
+B,0,4,hour daily,20,Network,94.5833,7.60499,0
+B,0,4,hour adaptive,21,Network,96.7708,7.59923,1.25
+B,0,4,hour daily,21,Network,94.4792,7.60499,0
+B,0,4,hour adaptive,22,Network,97.8125,7.56439,0.625
+B,0,4,hour daily,22,Network,95.2083,7.60499,0
+B,0,4,hour adaptive,23,Network,97.6042,7.53678,0.520833
+B,0,4,hour daily,23,Network,95.2083,7.60499,0
+B,0,5,daily level,80,Network,77.46,5.51765,0
+B,0,5,adaptive level,80,Network,80.0635,5.82965,0.160814
+B,0,5,daily level,90,Network,87.061,6.62197,0
+B,0,5,adaptive level,90,Network,90.0209,6.72447,0.664986
+B,0,5,daily level,95,Network,92.181,7.58941,0
+B,0,5,adaptive level,95,Network,95.0017,7.78003,1.83849
+B,0,5,daily level,98,Network,95.6971,8.84502,0
+B,0,5,adaptive level,98,Network,97.992,9.04079,4.15073
+B,0,5,daily level,99,Network,97.4139,9.7868,0
+B,0,5,adaptive level,99,Network,98.9917,10.3071,8.51443
+B,0,5,step,0,Network,92.181,7.58941,0
+B,0,5,step,0.001,Network,94.9365,8.67534,0.373783
+B,0,5,step,0.002,Network,94.98,8.39958,0.921419
+B,0,5,step,0.005,Network,95.0017,7.78003,1.83849
+B,0,5,step,0.01,Network,95.0104,7.10339,2.77295
+B,0,5,step,0.02,Network,95.0148,6.67101,4.54624
+B,0,5,step,0.05,Network,95.0061,6.27995,8.56224
+B,0,5,hour adaptive,0,Network,98.2292,7.62609,0.520833
+B,0,5,hour daily,0,Network,97.0833,7.58947,0
+B,0,5,hour adaptive,1,Network,97.8125,7.59663,0.833333
+B,0,5,hour daily,1,Network,96.0417,7.58947,0
+B,0,5,hour adaptive,2,Network,98.0208,7.57762,0.833333
+B,0,5,hour daily,2,Network,96.0417,7.58947,0
+B,0,5,hour adaptive,3,Network,98.0208,7.55544,1.25
+B,0,5,hour daily,3,Network,95.625,7.58947,0
+B,0,5,hour adaptive,4,Network,97.5,7.72666,1.875
+B,0,5,hour daily,4,Network,93.75,7.58947,0
+B,0,5,hour adaptive,5,Network,92.3958,7.80546,1.77083
+B,0,5,hour daily,5,Network,89.1667,7.58947,0
+B,0,5,hour adaptive,6,Network,93.4375,7.76815,1.77083
+B,0,5,hour daily,6,Network,89.4792,7.58947,0
+B,0,5,hour adaptive,7,Network,94.1667,7.91307,1.77083
+B,0,5,hour daily,7,Network,91.4583,7.58947,0
+B,0,5,hour adaptive,8,Network,93.8478,7.84139,3.02398
+B,0,5,hour daily,8,Network,90.9281,7.58905,0
+B,0,5,hour adaptive,9,Network,91.2317,7.89362,2.6096
+B,0,5,hour daily,9,Network,89.1441,7.58864,0
+B,0,5,hour adaptive,10,Network,90.7098,7.96481,1.87891
+B,0,5,hour daily,10,Network,86.8476,7.58864,0
+B,0,5,hour adaptive,11,Network,88.2845,7.73892,2.51046
+B,0,5,hour daily,11,Network,82.8452,7.5878,0
+B,0,5,hour adaptive,12,Network,88.1799,7.70033,2.09205
+B,0,5,hour daily,12,Network,82.2176,7.5878,0
+B,0,5,hour adaptive,13,Network,92.1548,7.77176,2.92887
+B,0,5,hour daily,13,Network,86.0879,7.5878,0
+B,0,5,hour adaptive,14,Network,93.8285,7.74923,2.82427
+B,0,5,hour daily,14,Network,88.3891,7.5878,0
+B,0,5,hour adaptive,15,Network,95.3635,7.68971,2.95047
+B,0,5,hour daily,15,Network,89.9895,7.59683,0
+B,0,5,hour adaptive,16,Network,94.5833,7.73609,2.39583
+B,0,5,hour daily,16,Network,93.5417,7.58947,0
+B,0,5,hour adaptive,17,Network,95.7292,7.8202,2.29167
+B,0,5,hour daily,17,Network,93.6458,7.58947,0
+B,0,5,hour adaptive,18,Network,96.4583,8.14183,1.5625
+B,0,5,hour daily,18,Network,93.9583,7.58947,0
+B,0,5,hour adaptive,19,Network,98.125,8.1669,1.45833
+B,0,5,hour daily,19,Network,96.4583,7.58947,0
+B,0,5,hour adaptive,20,Network,98.2292,7.89282,1.5625
+B,0,5,hour daily,20,Network,97.9167,7.58947,0
+B,0,5,hour adaptive,21,Network,97.9167,7.74554,1.35417
+B,0,5,hour daily,21,Network,96.6667,7.58947,0
+B,0,5,hour adaptive,22,Network,97.9167,7.66197,1.14583
+B,0,5,hour daily,22,Network,97.5,7.58947,0
+B,0,5,hour adaptive,23,Network,97.8125,7.64198,0.9375
+B,0,5,hour daily,23,Network,97.3958,7.58947,0

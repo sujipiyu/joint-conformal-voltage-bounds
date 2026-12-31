@@ -1,0 +1,14 @@
+TEST PLAN FOR THE MEASURED DATA - written 30 Dec 2026, after checking data quality and before computing any result.
+
+Data      SoCal 28-Bus dataset, 15-minute means, 1 Sep 2024 to 31 Jul 2025 (UTC). August 2025 could not be downloaded.
+Targets   42 phase voltages: L1-L3 of meters 3-14, 16 and 22 (480 V side), per unit of 277.13 V.
+Excluded  meters 15 and 23 (no data for most of the period); meter 24 (nominal voltage unclear: 415 V transformer).
+Inputs    substation-side voltages (meters 17-21), active power of every metered branch with data, two PV powers, hour of day.
+Removed   intervals with a missing value, or with any target or substation voltage below 0.8 pu (part of the site de-energised).
+Split     train 1 Sep-31 Oct 2024; choose epoch and scales s_j 1-15 Nov; first calibration 16-30 Nov; test 1 Dec 2024-31 Jul 2025.
+Predictor network 128-128-64 as in the simulations (5 seeds). Ridge regression as a second predictor. Never retrained.
+Bands     95% level: joint scaled calibrated once; joint scaled recalibrated each day on the latest 500 valid intervals before that day
+          (PRIMARY); the same with an online level adjustment (Gibbs and Candes, step 0.005); per bus recalibrated each day.
+Windows   250, 500, 1000 and 2000 intervals as a sensitivity check.
+Report    joint coverage overall, by month and in the worst 7-day block; mean width; share of intervals outside 0.95-1.05 pu
+          without an alarm. Results are reported whatever they are.
